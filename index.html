@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Hoy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f2f5f8;--s:#fff;--ink:#16222e;--mu:#5d6b79;--ln:#dde3ea;--ac:#0e7c86;--ai:#fff;--esp:#6d4fd1;--f1:#d23b3b;--fut:#2f8f4e;--arg:#2a6fc4;--loc:#c07b10;--mundo:#6b7785}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1720;--s:#17222d;--ink:#e8eef4;--mu:#9aa8b6;--ln:#26333f;--ac:#4fc3cc;--ai:#06242a;--esp:#a592f0;--f1:#f07878;--fut:#6fcf8d;--arg:#6fa8ee;--loc:#e3a951;--mundo:#9aa8b6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{font:700 2.4rem/1.1 Georgia,serif;margin:8px 0 2px}
+h2{font:700 1.25rem/1.2 Georgia,serif;margin:22px 0 10px}
+.sub{color:var(--mu);margin:0 0 16px;font-size:.92rem}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:2px 16px 14px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--ln);background:var(--s);color:var(--ink);padding:8px 14px;border-radius:999px;font:inherit;font-size:.92rem;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ac);color:var(--ai);border-color:var(--ac)}
+.card{background:var(--s);border:1px solid var(--ln);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.row{display:flex}
+.item{flex:1;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:14px 16px;cursor:pointer}
+.tp{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--mu);margin-bottom:4px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--tc)}
+.ti{font:700 1.12rem/1.3 Georgia,serif;margin:0 0 8px}
+.lead .ti{font-size:1.45rem}
+.me{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--mu)}
+.bars{display:flex;gap:3px}.bars i{width:7px;height:14px;border-radius:2px;background:var(--ln)}.bars i.on{background:var(--tc)}
+.star{flex:none;margin:8px 8px 0 0;width:44px;height:44px;border:0;background:none;font-size:1.4rem;color:var(--mu);cursor:pointer}
+.star[aria-pressed=true]{color:var(--ac)}
+.more{display:none;border-top:1px solid var(--ln);padding:12px 16px;font-size:.9rem;color:var(--mu)}
+.card.open .more{display:block}
+.more a{display:block;color:var(--ac);padding:4px 0}
+.rest{list-style:none;margin:0;padding:0}.rest li{padding:12px 0;border-bottom:1px solid var(--ln)}
+.rest a{color:var(--ink);font-weight:600;text-decoration:none}
+.rest .m{font-size:.82rem;color:var(--mu);margin-top:2px}
+.msg{color:var(--mu);padding:12px 0}
+button:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>Hoy</h1>
+<p class="sub" id="sub">Cargando...</p>
+<div class="chips" id="chips"></div>
+<h2>Lo más importante</h2><div id="top"></div>
+<h2>El resto del día</h2><ul class="rest" id="rest"></ul>
+</main>
+<script>
+var T={esp:"Espacio y ciencia",f1:"F1 y autos",fut:"Fútbol",arg:"Argentina",loc:"Zona Norte",mundo:"Mundo"};
+var D=null,sel="todos",saved={};
+try{saved=JSON.parse(localStorage.getItem("guardadas")||"{}")}catch(e){}
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e}
+function hace(h){return h<1?"hace menos de 1 h":h<24?"hace "+Math.round(h)+" h":"hace "+Math.round(h/24)+" d"}
+function bars(n){var s=el("span","bars");for(var i=0;i<10;i++){var b=document.createElement("i");if(i<n)b.className="on";s.appendChild(b)}return s}
+function chips(){var c=document.getElementById("chips");c.textContent="";
+  [["todos","Todo"]].concat(Object.keys(T).map(function(k){return[k,T[k]]})).forEach(function(p){
+    var b=el("button","chip",p[1]);b.setAttribute("aria-pressed",sel===p[0]);
+    b.onclick=function(){sel=p[0];chips();draw()};c.appendChild(b)})}
+function draw(){
+  var top=document.getElementById("top");top.textContent="";
+  var v=D.top.filter(function(x){return sel==="todos"||x.tema===sel});
+  v.forEach(function(x,i){
+    var card=el("div","card"+(i===0&&sel==="todos"?" lead":""));card.style.setProperty("--tc","var(--"+x.tema+")");
+    var row=el("div","row"),b=el("button","item");
+    var tp=el("div","tp");tp.appendChild(el("span","dot"));tp.appendChild(el("span",null,T[x.tema]));
+    b.appendChild(tp);b.appendChild(el("p","ti",x.titulo));
+    var me=el("div","me");me.appendChild(bars(x.medios));me.appendChild(el("span",null,x.medios+(x.medios>1?" medios":" medio")+", "+hace(x.horas)));b.appendChild(me);
+    b.onclick=function(){card.classList.toggle("open")};
+    var s=el("button","star",saved[x.link]?"★":"☆");s.setAttribute("aria-label","Guardar nota");s.setAttribute("aria-pressed",!!saved[x.link]);
+    s.onclick=function(){if(saved[x.link])delete saved[x.link];else saved[x.link]=1;
+      try{localStorage.setItem("guardadas",JSON.stringify(saved))}catch(e){}
+      s.textContent=saved[x.link]?"★":"☆";s.setAttribute("aria-pressed",!!saved[x.link])};
+    row.appendChild(b);row.appendChild(s);card.appendChild(row);
+    var m=el("div","more");m.appendChild(el("div",null,"Por qué la ves: "+x.porque));
+    x.fuentes.forEach(function(f){var a=el("a",null,"Leer en "+f.n);a.href=f.link;a.target="_blank";a.rel="noopener";m.appendChild(a)});
+    card.appendChild(m);top.appendChild(card)});
+  if(!v.length)top.appendChild(el("p","msg","Hoy no hay notas importantes de este tema. Mirá el resto del día."));
+  var r=document.getElementById("rest");r.textContent="";
+  var rs=D.resto.filter(function(x){return sel==="todos"||x.tema===sel});
+  rs.forEach(function(x){var li=el("li"),a=el("a",null,x.titulo);a.href=x.link;a.target="_blank";a.rel="noopener";li.appendChild(a);
+    li.appendChild(el("div","m",T[x.tema]+", "+x.fuentes[0].n+", "+hace(x.horas)));r.appendChild(li)});
+  if(!rs.length)r.appendChild(el("li","msg","No hay más notas de este tema por ahora."))}
+fetch("noticias.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){
+  D=d;var g=new Date(d.generado);
+  document.getElementById("sub").textContent="Actualizado "+g.toLocaleString("es-AR",{weekday:"long",hour:"2-digit",minute:"2-digit"})+(d.errores.length?". Fuentes que fallaron: "+d.errores.join(", "):"");
+  chips();draw()}).catch(function(){document.getElementById("sub").textContent="Todavía no hay noticias. Ejecutá la acción Actualizar noticias en GitHub."});
+</script>
+</body>
+</html>
