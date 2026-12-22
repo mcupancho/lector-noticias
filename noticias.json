@@ -1,15 +1,59 @@
 {
- "generado": "2026-12-22T09:45:48.933859+00:00",
+ "generado": "2026-12-22T15:42:56.254107+00:00",
  "top": [
   {
-   "tema": "f1",
-   "titulo": "Cowell leaves Aston Martin as former Honda engineer joins",
-   "link": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/",
-   "medios": 4,
+   "tema": "arg",
+   "titulo": "Juicio por la muerte de Maradona, en vivo: gran expectativa por el veredicto en los Tribunales de San Isidro",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-en-vivo-expectativa-por-el-veredicto-en-los-tribunales-de-san-isidro/",
+   "medios": 3,
    "fuentes": [
     {
-     "n": "GPFans",
-     "link": "https://www.gpfans.com/en/f1-news/1094511/aston-martin-f1-david-george-honda-andy-cowell-exit/"
+     "n": "Infobae",
+     "link": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-en-vivo-expectativa-por-el-veredicto-en-los-tribunales-de-san-isidro/"
+    },
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/seguridad/juicio-por-la-muerte-de-maradona-en-vivo-se-conoce-la-sentencia-en-el-tribunal-de-san-isidro-con-nid22122026/"
+    },
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/sociedad/el-juicio-por-la-muerte-de-maradona-llega-a-su-fin-y-hay-hermetismo-a-horas-del-veredicto_a6b291e33f79f1f4c01c01d83"
+    }
+   ],
+   "horas": 0.0,
+   "porque": "La cubren 3 fuentes."
+  },
+  {
+   "tema": "arg",
+   "titulo": "Precio del dólar hoy en México: cotización de apertura del 22 de diciembre",
+   "link": "https://www.infobae.com/mexico/2026/12/22/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-22-de-diciembre/",
+   "medios": 3,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/mexico/2026/12/22/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-22-de-diciembre/"
+    },
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid22122026/"
+    },
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/economia/---en-vivo---precio-del-dolar-hoy-martes-22-de-diciembre-de-2026_a6b2a3e6ceb91485e96840f75"
+    }
+   ],
+   "horas": 0.1,
+   "porque": "La cubren 3 fuentes."
+  },
+  {
+   "tema": "f1",
+   "titulo": "Aston Martin reveal Adrian Newey 'understatement': 'He is ahead of time'",
+   "link": "https://racingnews365.com/aston-martin-reveal-adrian-newey-understatement-he-is-ahead-of-time",
+   "medios": 3,
+   "fuentes": [
+    {
+     "n": "RacingNews365",
+     "link": "https://racingnews365.com/aston-martin-reveal-adrian-newey-understatement-he-is-ahead-of-time"
     },
     {
      "n": "Autosport",
@@ -18,97 +62,49 @@
     {
      "n": "The Race",
      "link": "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/"
-    },
-    {
-     "n": "RacingNews365",
-     "link": "https://racingnews365.com/aston-martin-confirm-exit-of-major-team-figure-in-senior-management-shake-up"
     }
    ],
-   "horas": 17.0,
-   "porque": "La cubren 4 fuentes."
+   "horas": 3.0,
+   "porque": "La cubren 3 fuentes."
   },
   {
-   "tema": "arg",
-   "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 22 de diciembre",
-   "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid22122026/",
+   "tema": "mundo",
+   "titulo": "Wall Street cotiza a la baja por los chips: Nvidia cede tras la ley que endurece la venta de tecnología de IA a China",
+   "link": "https://www.infobae.com/america/mundo/2026/12/22/wall-street-abrio-a-la-baja-por-los-chips-nvidia-cede-casi-5-tras-la-ley-que-endurece-la-venta-de-tecnologia-de-ia-a-china/",
    "medios": 3,
    "fuentes": [
     {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid22122026/"
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/mundo/2026/12/22/wall-street-abrio-a-la-baja-por-los-chips-nvidia-cede-casi-5-tras-la-ley-que-endurece-la-venta-de-tecnologia-de-ia-a-china/"
     },
     {
-     "n": "Olé",
-     "link": "https://www.ole.com.ar/agenda-deportiva/partidos-hoy-martes-22-diciembre-horario-ver-futbol-vivo-tv-online_0_yGqbBWNkYP.html"
+     "n": "BBC Mundo",
+     "link": "https://www.bbc.com/mundo/articles/cjn55zxkegr9o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "n": "Clarín",
-     "link": "https://www.clarin.com/economia/dolar-blue-hoy-cotiza-martes-22-diciembre_0_TCBvrzsCKX.html"
+     "n": "DW Español",
+     "link": "https://www.dw.com/es/ee-uu-endurece-los-controles-sobre-la-exportación-de-chips-a-china/a-80275046?maca=spa-rss-sp-all-1122-rdf"
     }
    ],
    "horas": 0.1,
    "porque": "La cubren 3 fuentes."
   },
   {
-   "tema": "arg",
-   "titulo": "Leandro Paredes se adjudicó el Olimpia de Oro",
-   "link": "https://noticiasargentinas.com/deportes/leandro-paredes-se-adjudico-el-olimpia-de-oro_a6b29e339f79f1f4c01ce7110",
-   "medios": 3,
-   "fuentes": [
-    {
-     "n": "Agencia Noticias Argentinas",
-     "link": "https://noticiasargentinas.com/deportes/leandro-paredes-se-adjudico-el-olimpia-de-oro_a6b29e339f79f1f4c01ce7110"
-    },
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/deportes/futbol/leandro-paredes-gano-el-olimpia-de-oro-en-una-noche-en-la-gran-fiesta-del-deporte-argentino-nid21122026/"
-    },
-    {
-     "n": "Olé",
-     "link": "https://www.ole.com.ar/poli/leandro-paredes-olimpia-oro-premios_0_KlHKxLUFMf.html"
-    }
-   ],
-   "horas": 7.0,
-   "porque": "La cubren 3 fuentes."
-  },
-  {
-   "tema": "loc",
-   "titulo": "Milei confirmó que Diego Santilli será candidato a gobernador de la provincia de Buenos Aires",
-   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/",
-   "medios": 3,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/"
-    },
-    {
-     "n": "Zona Norte (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGhUTXAtUVVENmt6WUE3YkxBTXRXenVFYkpXN3owaVFWRC0yQ3c3NEwxbHdNNVM2UktDLXk4SG9uYklGN2hNWG9wRXdEVHNLVmY2eHRGU0phQ2oxLVZQVGVVZWdGSDNta3hBalRrZkx5Y2QyOFNqdlM1ZEZoM21fNzVXay03WWl4c0RwLXp5ZTZFT3RmeUJLZ1BiLVZmaS0yX01QbnRqZU52eDhraWsxVXVPUi1wNHZnMjlReE54WWZ3dUU?oc=5"
-    },
-    {
-     "n": "Noticias de la Zona Norte",
-     "link": "https://www.quepasaweb.com.ar/milei-confirmo-que-diego-santilli-sera-candidato-a-gobernador-de-la-provincia-de-buenos-aires-en-2027/"
-    }
-   ],
-   "horas": 6.7,
-   "porque": "La cubren 3 fuentes."
-  },
-  {
-   "tema": "fut",
-   "titulo": "Spurs latest: Trabzonspor agree £10m Richarlison fee",
-   "link": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "tema": "f1",
+   "titulo": "Alpine sets date to reveal new 2027 F1 Gucci livery",
+   "link": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/",
    "medios": 2,
    "fuentes": [
     {
-     "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2E3dzdBMk9iMTh5SkVnUmZUbkNXZ0libERDd3BKQVZiVnM4X0FiS29ETWdlWF91MmM4RHY3RUYxOEozWGRtVlBINjl3bmZVOGd2R0FFQ2p4NTM4TnljMm5wQU1SeUQyYWNIcjJmdmYxUmxrSTZIdjdHNU14VDVVb01OR3EtZHR1d1BmZ0hHdmFGNFA4OEhvVEEzMjZsVDdKd2NGdHk5ZC1RWGPSAbABQVVfeXFMT0R4SS1jRk16YldydWVuMFhqWWJ1OE5Db24xU1B4bkJ4RVhmc21TTGNvNFROWkhzR2pGQnRGZU9kaXUzYzZmSzlDaDRMbU1TNkZrRF9MaXF4SUVuNXFESzFJbWtvZmd4WmlaYmk0czhoX2FNSHFDQXNqX01aU3hMSHR1dWtCWWxnVUNGY1dKd1k1UkJfZldVRHppU21tdkVnRDNpMHhKQU1sUTgzZDNjWFM?oc=5"
+     "n": "Autosport",
+     "link": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/"
     },
     {
-     "n": "Sky Sports",
-     "link": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+     "n": "RacingNews365",
+     "link": "https://racingnews365.com/alpine-drop-massive-hint-over-new-f1-team-livery-as-reveal-date-confirmed"
     }
    ],
-   "horas": 0.2,
+   "horas": 0.4,
    "porque": "La cubren 2 fuentes."
   },
   {
@@ -119,1083 +115,1091 @@
    "fuentes": [
     {
      "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYy1lU3VtRnU5MVFlVEpuYnh0VGtkZGRwSHFteGZHZ3JhRzZSelVIY3JuR2dwcG9Yc2NHS1hPLU1EZl8wdGVYa3JKanloc2JBX1QyUDloUTV6MXA5N3NjVl9rMlRqcGtqeG8ybmJYN3Z3WTVzcWFCTWtCX09EM3JKQ2w4LVFmMVVISG1sbU5WbF9LUzRiclpnQg?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmVDVFlsbUhteHRMYU5mTzFvOEc2WUZxb3pyc2lZWHZudE1Eb0phNmVNV0dheldtdjgwQUNYYThNbU5wQlFVV2JEMVM0MFhUbHF1bGJiMTluSWVyMG9fOXQ1b1JiZ1cyaXpYYzVEdGU0R09FR1laeVVvTXFOVkJPNllNX2EzdTNXUk1wNzcwZmg4OEpmTHlkRWlmclRLSGI2?oc=5"
     },
     {
      "n": "Sky Sports",
      "link": "https://www.skysports.com/football/news/11661/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat"
     }
    ],
-   "horas": 1.0,
+   "horas": 0.3,
    "porque": "La cubren 2 fuentes."
   },
   {
-   "tema": "esp",
-   "titulo": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
-   "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+   "tema": "fut",
+   "titulo": "Why Manzambi is such a fun addition to the Premier League",
+   "link": "https://www.skysports.com/football/news/11661/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
    "medios": 2,
    "fuentes": [
     {
-     "n": "Phys.org",
-     "link": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html"
+     "n": "Premier League (Google News)",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0RCa2hKX2dtUDVfNGpCZ3dSVHNwWHlkOTVNb21kMnRSZXA1X0JPd2kyU2xBbTdVYk1nZTVhN1R6Uk9mUVItcEF6bjhzcktDNFNnNERnRVR4T3l1ZjVSdmRlZE1jSUlhZXZrdDFBOUNRWThHVGJqMkswSXU5TXIwQ214bGdHcTJZbXNjYW53TklKZEhCUDRNczZXb2JubDA?oc=5"
     },
     {
-     "n": "Space.com",
-     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+     "n": "Sky Sports",
+     "link": "https://www.skysports.com/football/news/11661/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league"
     }
    ],
-   "horas": 2.4,
+   "horas": 0.8,
    "porque": "La cubren 2 fuentes."
   }
  ],
  "resto": [
   {
    "tema": "arg",
-   "titulo": "Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando bien”, dijo el Presidente",
-   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/"
-    }
-   ],
-   "horas": 0.1
-  },
-  {
-   "tema": "arg",
-   "titulo": "Juicio por la muerte de Maradona EN VIVO: se conoce la sentencia en el Tribunal de San Isidro con seis imputados",
-   "link": "https://www.lanacion.com.ar/seguridad/juicio-por-la-muerte-de-maradona-en-vivo-se-conoce-la-sentencia-en-el-tribunal-de-san-isidro-con-nid22122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/seguridad/juicio-por-la-muerte-de-maradona-en-vivo-se-conoce-la-sentencia-en-el-tribunal-de-san-isidro-con-nid22122026/"
-    }
-   ],
-   "horas": 0.1
-  },
-  {
-   "tema": "arg",
-   "titulo": "La Justicia declara procedente el despido de un trabajador que aprovechaba el teletrabajo concedido por su empresa para atender clientes de otro negocio",
-   "link": "https://www.infobae.com/espana/2026/12/22/la-justicia-avala-el-despido-procedente-de-un-trabajador-que-aprovechaba-el-teletrabajo-concedido-por-su-empresa-para-atender-clientes-de-otro-negocio/",
+   "titulo": "Alemania mostró todo su potencial en su debut en el Mundial 2026: goleó 7-1 a Curazao",
+   "link": "https://www.infobae.com/deportes/2026/06/14/alemania-vs-curazao-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/espana/2026/12/22/la-justicia-avala-el-despido-procedente-de-un-trabajador-que-aprovechaba-el-teletrabajo-concedido-por-su-empresa-para-atender-clientes-de-otro-negocio/"
+     "link": "https://www.infobae.com/deportes/2026/06/14/alemania-vs-curazao-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/"
     }
    ],
-   "horas": 0.1
+   "horas": 0.0
   },
   {
    "tema": "arg",
-   "titulo": "El liderazgo que multiplica resultados: el impacto económico de un buen gerente y 5 preguntas para cerrar el año",
-   "link": "https://www.infobae.com/economia/finanzas-y-negocios/2026/12/22/el-liderazgo-que-multiplica-resultados-el-impacto-economico-de-un-buen-gerente-y-5-preguntas-para-cerrar-el-ano/",
+   "titulo": "Mario Oporto y la crisis de la escuela secundaria: “Muchas veces caímos en que no enseñamos en nombre de la inclusión”",
+   "link": "https://www.infobae.com/educacion/2026/12/22/mario-oporto-y-la-crisis-de-la-escuela-secundaria-muchas-veces-caimos-en-que-no-ensenamos-en-nombre-de-la-inclusion/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/economia/finanzas-y-negocios/2026/12/22/el-liderazgo-que-multiplica-resultados-el-impacto-economico-de-un-buen-gerente-y-5-preguntas-para-cerrar-el-ano/"
+     "link": "https://www.infobae.com/educacion/2026/12/22/mario-oporto-y-la-crisis-de-la-escuela-secundaria-muchas-veces-caimos-en-que-no-ensenamos-en-nombre-de-la-inclusion/"
     }
    ],
-   "horas": 0.1
+   "horas": 0.0
   },
   {
    "tema": "arg",
-   "titulo": "Más de 30.000 usuarios sin luz durante la madrugada en el AMBA: cuáles son las zonas más afectadas",
-   "link": "https://www.infobae.com/sociedad/2026/12/22/mas-de-30000-usuarios-sin-luz-durante-la-madrugada-en-el-amba-cuales-son-las-zonas-mas-afectadas/",
-   "medios": 2,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/sociedad/2026/12/22/mas-de-30000-usuarios-sin-luz-durante-la-madrugada-en-el-amba-cuales-son-las-zonas-mas-afectadas/"
-    },
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/sociedad/mas-de-30-mil-usuarios-quedaron-sin-luz-en-el-amba-durante-la-madrugada-nid22122026/"
-    }
-   ],
-   "horas": 0.1
-  },
-  {
-   "tema": "arg",
-   "titulo": "El BNG y Adelante Andalucía constituyen un grupo parlamentario conjunto en el Congreso",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-bng-y-adelante-andalucia-constituyen-un-grupo-parlamentario-conjunto-en-el-congreso/",
+   "titulo": "Empezó el verano: todo lo que hay que saber sobre velocidades, radares y drones en la Ruta 2",
+   "link": "https://www.infobae.com/economia/2026/12/22/empezo-el-verano-todo-lo-que-hay-que-saber-sobre-velocidades-radares-y-drones-en-la-ruta-2/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-bng-y-adelante-andalucia-constituyen-un-grupo-parlamentario-conjunto-en-el-congreso/"
+     "link": "https://www.infobae.com/economia/2026/12/22/empezo-el-verano-todo-lo-que-hay-que-saber-sobre-velocidades-radares-y-drones-en-la-ruta-2/"
     }
    ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "Recurren la libertad de 5 investigados por la muerte de una niña de 2 años en Plasencia",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/recurren-la-libertad-de-5-investigados-por-la-muerte-de-una-nina-de-2-anos-en-plasencia/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/recurren-la-libertad-de-5-investigados-por-la-muerte-de-una-nina-de-2-anos-en-plasencia/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cartas en la basura y falsas entregas de burofaxes: 5 detenidos por fraudes en el reparto",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/cartas-en-la-basura-y-falsas-entregas-de-burofaxes-5-detenidos-por-fraudes-en-el-reparto/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/cartas-en-la-basura-y-falsas-entregas-de-burofaxes-5-detenidos-por-fraudes-en-el-reparto/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "Intervienen 178 kilos de cocaína en el puerto de Tarragona procedente de Costa Rica",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/intervienen-178-kilos-de-cocaina-en-el-puerto-de-tarragona-procedente-de-costa-rica/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/intervienen-178-kilos-de-cocaina-en-el-puerto-de-tarragona-procedente-de-costa-rica/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "El 91.256, cuarto quinto premio de la Lotería de Navidad",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-91256-cuarto-quinto-premio-de-la-loteria-de-navidad/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-91256-cuarto-quinto-premio-de-la-loteria-de-navidad/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "Detenida en Lorca (Murcia) una fugitiva condenada por tráfico de drogas en Italia",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/detenida-en-lorca-murcia-una-fugitiva-condenada-por-trafico-de-drogas-en-italia/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/detenida-en-lorca-murcia-una-fugitiva-condenada-por-trafico-de-drogas-en-italia/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "Alias Silvana Guerrero concentra poder en el ELN y vuelve a agitar la crisis en el Catatumbo",
-   "link": "https://www.infobae.com/colombia/2026/12/22/alias-silvana-guerrero-concentra-poder-en-el-eln-y-vuelve-a-agitar-la-crisis-en-el-catatumbo/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/colombia/2026/12/22/alias-silvana-guerrero-concentra-poder-en-el-eln-y-vuelve-a-agitar-la-crisis-en-el-catatumbo/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "La alegría llega a Baza (Granada) tras caer íntegros los 12,3 millones de un quinto premio",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/la-alegria-llega-a-baza-granada-tras-caer-integros-los-123-millones-de-un-quinto-premio/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/la-alegria-llega-a-baza-granada-tras-caer-integros-los-123-millones-de-un-quinto-premio/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "Rufián destaca como un \"acto de madurez\" la entrada de ERC en la Mesa del Congreso",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/rufian-destaca-como-un-acto-de-madurez-la-entrada-de-erc-en-la-mesa-del-congreso/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/rufian-destaca-como-un-acto-de-madurez-la-entrada-de-erc-en-la-mesa-del-congreso/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "Irán afronta su tercer cierre nacional en menos de dos semanas por la escasez de gas",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/iran-afronta-su-tercer-cierre-nacional-en-menos-de-dos-semanas-por-la-escasez-de-gas/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/iran-afronta-su-tercer-cierre-nacional-en-menos-de-dos-semanas-por-la-escasez-de-gas/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "Un buque cisterna sufre un incendio tras ser alcanzado por un proyectil frente a Emiratos",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/un-buque-cisterna-sufre-un-incendio-tras-ser-alcanzado-por-un-proyectil-frente-a-emiratos/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/un-buque-cisterna-sufre-un-incendio-tras-ser-alcanzado-por-un-proyectil-frente-a-emiratos/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "El agente de diagnóstico inteligente de Huawei protege el consumo de electricidad de los hogares en Xiangtan",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/el-agente-de-diagnostico-inteligente-de-huawei-protege-el-consumo-de-electricidad-de-los-hogares-en-xiangtan/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/el-agente-de-diagnostico-inteligente-de-huawei-protege-el-consumo-de-electricidad-de-los-hogares-en-xiangtan/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "El IRS penalizará a quienes reclamen créditos erróneos en sus taxes: “Enviaremos un aviso o carta si tiene una multa”",
-   "link": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/el-irs-penalizara-a-quienes-reclamen-creditos-erroneos-en-sus-taxes-enviaremos-un-aviso-o-carta-si-nid21122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/el-irs-penalizara-a-quienes-reclamen-creditos-erroneos-en-sus-taxes-enviaremos-un-aviso-o-carta-si-nid21122026/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "EEUU aprueba una posible venta a Arabia Saudí de un sistema de alerta ante misiles balísticos",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/eeuu-aprueba-una-posible-venta-a-arabia-saudi-de-un-sistema-de-alerta-ante-misiles-balisticos/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/eeuu-aprueba-una-posible-venta-a-arabia-saudi-de-un-sistema-de-alerta-ante-misiles-balisticos/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "ASML mantiene sus planes de inversión, pero advierte de posibles perturbaciones por la MATCH Act de EEUU",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/asml-mantiene-sus-planes-de-inversion-pero-advierte-de-posibles-perturbaciones-por-la-match-act-de-eeuu/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/asml-mantiene-sus-planes-de-inversion-pero-advierte-de-posibles-perturbaciones-por-la-match-act-de-eeuu/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "Alegría y ánimo en el patio de butacas del Teatro Real al inicio del Sorteo de Navidad: \"¡Que toque!\"",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/alegria-y-animo-en-el-patio-de-butacas-del-teatro-real-al-inicio-del-sorteo-de-navidad-que-toque/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/alegria-y-animo-en-el-patio-de-butacas-del-teatro-real-al-inicio-del-sorteo-de-navidad-que-toque/"
-    }
-   ],
-   "horas": 0.2
-  },
-  {
-   "tema": "arg",
-   "titulo": "La informalidad laboral en América Latina se estanca en el 46,9% en 2026 y suma 1,3 millones de trabajadores",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/la-informalidad-laboral-en-america-latina-se-estanca-en-el-469-en-2026-y-suma-13-millones-de-trabajadores/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/la-informalidad-laboral-en-america-latina-se-estanca-en-el-469-en-2026-y-suma-13-millones-de-trabajadores/"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "arg",
-   "titulo": "Tenga en cuenta: Así se regirá el Pico y placa en Medellín hoy, martes 22 de diciembre de 2026",
-   "link": "https://www.infobae.com/colombia/2026/12/22/tenga-en-cuenta-asi-se-regira-el-pico-y-placa-en-medellin-hoy-martes-22-de-diciembre-de-2026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/colombia/2026/12/22/tenga-en-cuenta-asi-se-regira-el-pico-y-placa-en-medellin-hoy-martes-22-de-diciembre-de-2026/"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "arg",
-   "titulo": "IPS alertan por nuevas cargas en 2027 y piden pagos oportunos para evitar afectaciones en la atención",
-   "link": "https://www.infobae.com/colombia/2026/12/22/ips-alertan-por-nuevas-cargas-en-2027-y-piden-pagos-oportunos-para-evitar-afectaciones-en-la-atencion/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/colombia/2026/12/22/ips-alertan-por-nuevas-cargas-en-2027-y-piden-pagos-oportunos-para-evitar-afectaciones-en-la-atencion/"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cinco razones para entender el fenómeno ‘Puedes verlo todo’: de la fascinación hacia la figura de Elizabeth Holmes al método de trabajo de Nathan Fielder",
-   "link": "https://www.infobae.com/espana/cultura/2026/12/22/cinco-razones-para-entender-el-fenomeno-puedes-verlo-todo-de-la-fascinacion-hacia-la-figura-de-elizabeth-holmes-al-metodo-de-trabajo-de-nathan-fielder/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/cultura/2026/12/22/cinco-razones-para-entender-el-fenomeno-puedes-verlo-todo-de-la-fascinacion-hacia-la-figura-de-elizabeth-holmes-al-metodo-de-trabajo-de-nathan-fielder/"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "fut",
-   "titulo": "Manchester United Faces 90-Year Christmas Bottom Crisis - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbjU0QUc5UVhiM19EUk5rLTlRV2p4bGtiZUpSVTZPdWVhSWg5VTN5U3VQSUZDeFdaSUlUTXNUM2tCUXEybkxVTkFDVG1lTUtRNGFXbndRbU5vdndud2NkZ24wSlVId1BEOEdOdjdROTJuWjkwRUhReGdmZ0l4M3VxZDV2ekk4Zw?oc=5",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbjU0QUc5UVhiM19EUk5rLTlRV2p4bGtiZUpSVTZPdWVhSWg5VTN5U3VQSUZDeFdaSUlUTXNUM2tCUXEybkxVTkFDVG1lTUtRNGFXbndRbU5vdndud2NkZ24wSlVId1BEOEdOdjdROTJuWjkwRUhReGdmZ0l4M3VxZDV2ekk4Zw?oc=5"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "arg",
-   "titulo": "Mientras Marvel triunfa con ‘Vengadores: Doomsday’, David Corenswet promete plantar cara con la secuela de ‘Superman’: “Ahora tiene más ritmo”",
-   "link": "https://www.infobae.com/espana/cultura/2026/12/22/mientras-marvel-triunfa-con-vengadores-doomsday-david-corenswet-promete-plantar-cara-con-la-secuela-de-superman-ahora-tiene-mas-ritmo/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/cultura/2026/12/22/mientras-marvel-triunfa-con-vengadores-doomsday-david-corenswet-promete-plantar-cara-con-la-secuela-de-superman-ahora-tiene-mas-ritmo/"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "arg",
-   "titulo": "Rendir bien en el trabajo y seguir sintiéndose al límite puede ser ansiedad sin diagnóstico",
-   "link": "https://www.infobae.com/salud/ciencia/2026/12/22/rendir-bien-en-el-trabajo-y-seguir-sintiendose-al-limite-puede-ser-ansiedad-sin-diagnostico/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/ciencia/2026/12/22/rendir-bien-en-el-trabajo-y-seguir-sintiendose-al-limite-puede-ser-ansiedad-sin-diagnostico/"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "arg",
-   "titulo": "La ciudad de California que busca prohibir operativos del ICE en propiedades municipales y ampliar la defensa legal de migrantes",
-   "link": "https://www.lanacion.com.ar/estados-unidos/california/la-ciudad-de-california-que-busca-prohibir-operativos-de-ice-en-propiedades-municipales-y-ampliar-la-nid20122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/estados-unidos/california/la-ciudad-de-california-que-busca-prohibir-operativos-de-ice-en-propiedades-municipales-y-ampliar-la-nid20122026/"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "f1",
-   "titulo": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
-   "link": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Autosport",
-     "link": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cerro Matoso pide conciliación con Canacol y advierte riesgo de frenar su única línea de producción",
-   "link": "https://www.infobae.com/colombia/2026/12/22/cerro-matoso-pide-conciliacion-con-canacol-y-advierte-riesgo-de-frenar-su-unica-linea-de-produccion/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/colombia/2026/12/22/cerro-matoso-pide-conciliacion-con-canacol-y-advierte-riesgo-de-frenar-su-unica-linea-de-produccion/"
-    }
-   ],
-   "horas": 0.4
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cómo elegir el vino ideal para la cena de Navidad",
-   "link": "https://www.infobae.com/mexico/2026/12/22/como-elegir-el-vino-ideal-para-la-cena-de-navidad/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/mexico/2026/12/22/como-elegir-el-vino-ideal-para-la-cena-de-navidad/"
-    }
-   ],
-   "horas": 0.4
-  },
-  {
-   "tema": "arg",
-   "titulo": "Sanidad investiga otras cuatro webs que recetan fármacos y propone reformar su regulación",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/sanidad-investiga-otras-cuatro-webs-que-recetan-farmacos-y-propone-reformar-su-regulacion/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/sanidad-investiga-otras-cuatro-webs-que-recetan-farmacos-y-propone-reformar-su-regulacion/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "TSJPV rechaza la solicitud cautelar de un padre para que su hija pase de curso con cuatro suspensos",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/tsjpv-rechaza-la-solicitud-cautelar-de-un-padre-para-que-su-hija-pase-de-curso-con-cuatro-suspensos/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/tsjpv-rechaza-la-solicitud-cautelar-de-un-padre-para-que-su-hija-pase-de-curso-con-cuatro-suspensos/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "A prisión por hacerse pasar por menor en redes para lograr fotos sexuales de niñas",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/a-prision-por-hacerse-pasar-por-menor-en-redes-para-lograr-fotos-sexuales-de-ninas/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/a-prision-por-hacerse-pasar-por-menor-en-redes-para-lograr-fotos-sexuales-de-ninas/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Nigeria cierra algunos pasos fronterizos con Níger tras cruzar 20.000 árabes expulsados",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/nigeria-cierra-algunos-pasos-fronterizos-con-niger-tras-cruzar-20000-arabes-expulsados/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/nigeria-cierra-algunos-pasos-fronterizos-con-niger-tras-cruzar-20000-arabes-expulsados/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Eisenkot niega que Netanyahu le informara de nuevos planes para atacar Irán y pide una investigación",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/eisenkot-niega-que-netanyahu-le-informara-de-nuevos-planes-para-atacar-iran-y-pide-una-investigacion/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/eisenkot-niega-que-netanyahu-le-informara-de-nuevos-planes-para-atacar-iran-y-pide-una-investigacion/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Incendios en Ciudad Bolívar afectan 11 hectáreas e investigan posibles loteos ilegales",
-   "link": "https://www.infobae.com/colombia/2026/12/22/incendios-en-ciudad-bolivar-afectan-11-hectareas-e-investigan-posibles-loteos-ilegales/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/colombia/2026/12/22/incendios-en-ciudad-bolivar-afectan-11-hectareas-e-investigan-posibles-loteos-ilegales/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Juan del Arco debuta con el Frigoríficos en el decisivo duelo con Nava",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/juan-del-arco-debuta-con-el-frigorificos-en-el-decisivo-duelo-con-nava/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/juan-del-arco-debuta-con-el-frigorificos-en-el-decisivo-duelo-con-nava/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Qualitas Energy compra a FRV un proyecto híbrido de 168 MWp solares y 1,34 GWh en baterías en Chile",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/qualitas-energy-compra-a-frv-un-proyecto-hibrido-de-168-mwp-solares-y-134-gwh-en-baterias-en-chile/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/qualitas-energy-compra-a-frv-un-proyecto-hibrido-de-168-mwp-solares-y-134-gwh-en-baterias-en-chile/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Precio de la gasolina hoy en España: las tarifas más altas y más bajas",
-   "link": "https://www.infobae.com/espana/2026/12/22/precio-de-la-gasolina-hoy-en-espana-las-tarifas-mas-altas-y-mas-bajas/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/2026/12/22/precio-de-la-gasolina-hoy-en-espana-las-tarifas-mas-altas-y-mas-bajas/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Álvaro Cunqueiro nacía hace 115 años, un día como hoy",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/alvaro-cunqueiro-nacia-hace-115-anos-un-dia-como-hoy/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/alvaro-cunqueiro-nacia-hace-115-anos-un-dia-como-hoy/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "El español Baba Miller se asienta en unos Clippers en caída libre",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/el-espanol-baba-miller-se-asienta-en-unos-clippers-en-caida-libre/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/el-espanol-baba-miller-se-asienta-en-unos-clippers-en-caida-libre/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Spears defiende a Timberlake y dice que escribió sus memorias \"con fines comerciales\"",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/spears-defiende-a-timberlake-y-dice-que-escribio-sus-memorias-con-fines-comerciales/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/spears-defiende-a-timberlake-y-dice-que-escribio-sus-memorias-con-fines-comerciales/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "FAC firmó contratos por más de $54.000 millones para mantener sus Kfir y Boeing 737, pero el presupuesto no alcanza",
-   "link": "https://www.infobae.com/colombia/2026/12/22/fac-firmo-contratos-por-mas-de-54000-millones-para-mantener-sus-kfir-y-boeing-737-pero-el-presupuesto-no-alcanza/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/colombia/2026/12/22/fac-firmo-contratos-por-mas-de-54000-millones-para-mantener-sus-kfir-y-boeing-737-pero-el-presupuesto-no-alcanza/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "fut",
-   "titulo": "Roberto Martinez takes over as USA men’s football coach - Inquirer.net",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0FIRWxjVjVaaWlRX3RkcXh5RHUyVVByMVgySVh0VGRLTktyZUctRk8tLWF3RXRjc2dnRVZKbUIwTERaXzdXaVpOZUpweE8yamJsQy1pU2xnU3JyZ1VMc0k0SFB6SHhDSlo3bDJLR0ZSMm5TSEJwblkzalhXQ0dKcVBQSjVjSVVsQjhHWkVXbjQzV2PSAZgBQVVfeXFMT1BJM0o2LXZPdUVHUzkzcEJMREVnSlpLU2xkdjFxcU1CY1BHQ2ZDaE9hX0Q2ZTA2SkVBelgyc2FWdkFtWjloV2w5X1RkZlhLeFVmRWFJcFJKa0RTYlQwSHh3TFlTaEFPbVE0aDBSZmMtWWJlRUtiRHQxUTdKZktUZDFFMUNRaVpZbXFNX2dXRTVXLUZma0UyaVg?oc=5",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0FIRWxjVjVaaWlRX3RkcXh5RHUyVVByMVgySVh0VGRLTktyZUctRk8tLWF3RXRjc2dnRVZKbUIwTERaXzdXaVpOZUpweE8yamJsQy1pU2xnU3JyZ1VMc0k0SFB6SHhDSlo3bDJLR0ZSMm5TSEJwblkzalhXQ0dKcVBQSjVjSVVsQjhHWkVXbjQzV2PSAZgBQVVfeXFMT1BJM0o2LXZPdUVHUzkzcEJMREVnSlpLU2xkdjFxcU1CY1BHQ2ZDaE9hX0Q2ZTA2SkVBelgyc2FWdkFtWjloV2w5X1RkZlhLeFVmRWFJcFJKa0RTYlQwSHh3TFlTaEFPbVE0aDBSZmMtWWJlRUtiRHQxUTdKZktUZDFFMUNRaVpZbXFNX2dXRTVXLUZma0UyaVg?oc=5"
-    }
-   ],
-   "horas": 0.6
-  },
-  {
-   "tema": "arg",
-   "titulo": "Luis de Llano, Francisco Aguirre y Manelick de la Parra: denuncias por abuso sexual infantil salpican a la industria cultural de México",
-   "link": "https://www.infobae.com/mexico/2026/12/22/luis-de-llano-francisco-aguirre-y-manelick-de-la-parra-denuncias-por-abuso-sexual-infantil-salpican-a-la-industria-cultural-de-mexico/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/mexico/2026/12/22/luis-de-llano-francisco-aguirre-y-manelick-de-la-parra-denuncias-por-abuso-sexual-infantil-salpican-a-la-industria-cultural-de-mexico/"
-    }
-   ],
-   "horas": 0.6
-  },
-  {
-   "tema": "f1",
-   "titulo": "Fernando Alonso offers hint over Formula 1 retirement timeline",
-   "link": "https://racingnews365.com/fernando-alonso-offers-hint-over-f1-retirement-timeline",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "RacingNews365",
-     "link": "https://racingnews365.com/fernando-alonso-offers-hint-over-f1-retirement-timeline"
-    }
-   ],
-   "horas": 0.6
-  },
-  {
-   "tema": "arg",
-   "titulo": "Mediaset prepara una Navidad llena de sorpresas en Telecinco y Cuatro: el regreso de Carlos Latre y el protagonismo de Xuso Jones",
-   "link": "https://www.infobae.com/espana/2026/12/22/mediaset-prepara-una-navidad-llena-de-sorpresas-en-telecinco-y-cuatro-el-regreso-de-carlos-latre-y-el-protagonismo-de-xuso-jones/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/2026/12/22/mediaset-prepara-una-navidad-llena-de-sorpresas-en-telecinco-y-cuatro-el-regreso-de-carlos-latre-y-el-protagonismo-de-xuso-jones/"
-    }
-   ],
-   "horas": 0.6
-  },
-  {
-   "tema": "arg",
-   "titulo": "Así fue el mega repaso por la carrera de Mirtha Legrand en su último programa",
-   "link": "https://www.lanacion.com.ar/espectaculos/asi-fue-el-mega-repaso-por-la-carrera-de-mirtha-legrand-en-su-ultimo-programa-nid21122026/",
-   "medios": 2,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/espectaculos/asi-fue-el-mega-repaso-por-la-carrera-de-mirtha-legrand-en-su-ultimo-programa-nid21122026/"
-    },
-    {
-     "n": "Agencia Noticias Argentinas",
-     "link": "https://noticiasargentinas.com/espectaculos/mirtha-legrand-emite-su-ultimo-programa--la-diva-de-los-almuerzos-se-despide-de-la-television_a6b29b8d4f79f1f4c01cca532"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Elena Roger y Abel Pintos cantaron “Honrar la vida” y emocionaron a Mirtha Legrand: “Desde el fondo de mi corazón les digo gracias”",
-   "link": "https://www.lanacion.com.ar/espectaculos/elena-roger-y-abel-pintos-cantaron-honrar-la-vida-y-emocionaron-a-mirtha-legrand-desde-el-fondo-de-nid22122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/espectaculos/elena-roger-y-abel-pintos-cantaron-honrar-la-vida-y-emocionaron-a-mirtha-legrand-desde-el-fondo-de-nid22122026/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija con Rodrigo De Paul",
-   "link": "https://www.lanacion.com.ar/espectaculos/la-mama-de-tini-stoessel-rompio-el-silencio-en-medio-del-casamiento-de-su-hija-con-rodrigo-de-paul-nid19122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/espectaculos/la-mama-de-tini-stoessel-rompio-el-silencio-en-medio-del-casamiento-de-su-hija-con-rodrigo-de-paul-nid19122026/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Fue el padre más querido de la TV, recibió amenazas y sufrió hasta sus últimos días por no haber podido ayudar a sus “hijos”",
-   "link": "https://www.lanacion.com.ar/espectaculos/fue-el-padre-mas-querido-de-la-tv-recibio-amenazas-y-sufrio-hasta-sus-ultimos-dias-por-no-haber-nid21122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/espectaculos/fue-el-padre-mas-querido-de-la-tv-recibio-amenazas-y-sufrio-hasta-sus-ultimos-dias-por-no-haber-nid21122026/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "“¿Vos sabés quién los casó?”: Daniel Gómez Rinaldi cuestionó la boda de Tini y De Paul",
-   "link": "https://www.lanacion.com.ar/espectaculos/vos-sabes-quien-los-caso-daniel-gomez-rinaldi-cuestiono-la-boda-de-tini-y-de-paul-nid21122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/espectaculos/vos-sabes-quien-los-caso-daniel-gomez-rinaldi-cuestiono-la-boda-de-tini-y-de-paul-nid21122026/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "mundo",
-   "titulo": "Kushner rejects EU+ ceasefire demand – media",
-   "link": "https://rt-english.com/news/650447-kushner-european-security-framework/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "RT World News",
-     "link": "https://rt-english.com/news/650447-kushner-european-security-framework/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Empezó con un chiste por un lechón y terminó por cumplir el sueño a niños de un hogar: la colecta solidaria que encabezó Jimena Barón",
-   "link": "https://www.lanacion.com.ar/espectaculos/empezo-con-un-chiste-por-un-lechon-y-termino-por-cumplir-el-sueno-a-ninos-de-un-hogar-la-colecta-nid21122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/espectaculos/empezo-con-un-chiste-por-un-lechon-y-termino-por-cumplir-el-sueno-a-ninos-de-un-hogar-la-colecta-nid21122026/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "fut",
-   "titulo": "Nueve campeones en tres años: no siempre ganan los mismos en el fútbol argentino",
-   "link": "https://www.ole.com.ar/futbol-primera/clubes-campeones-anos-futbol-argentino-abanico-competencias-liga-profesional_0_keLdEnSrc5.html",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Olé",
-     "link": "https://www.ole.com.ar/futbol-primera/clubes-campeones-anos-futbol-argentino-abanico-competencias-liga-profesional_0_keLdEnSrc5.html"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Las infantas Elena y Cristina pasarán la Navidad en Zarzuela  para arropar a la reina Sofía en su primer año sin Irene de Grecia",
-   "link": "https://www.infobae.com/espana/2026/12/22/las-infantas-elena-y-cristina-pasaran-la-navidad-en-zarzuela-para-arropar-a-la-reina-sofia-en-su-primer-ano-sin-irene-de-grecia/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/2026/12/22/las-infantas-elena-y-cristina-pasaran-la-navidad-en-zarzuela-para-arropar-a-la-reina-sofia-en-su-primer-ano-sin-irene-de-grecia/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "La huelga de vigilantes sigue provocando colas en los controles del aeropuerto de El Prat",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/la-huelga-de-vigilantes-sigue-provocando-colas-en-los-controles-del-aeropuerto-de-el-prat/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/la-huelga-de-vigilantes-sigue-provocando-colas-en-los-controles-del-aeropuerto-de-el-prat/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Receta simple de pan dulce casero esponjoso en pocos pasos, ideal para la Navidad",
-   "link": "https://www.lanacion.com.ar/recetas/receta-simple-de-pan-dulce-casero-esponjoso-en-pocos-pasos-ideal-para-la-navidad-nid21122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/recetas/receta-simple-de-pan-dulce-casero-esponjoso-en-pocos-pasos-ideal-para-la-navidad-nid21122026/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Detenidos un hombre y una mujer por retener, lesionar y agredir sexualmente a una pareja en Puertollano",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/detenidos-un-hombre-y-una-mujer-por-retener-lesionar-y-agredir-sexualmente-a-una-pareja-en-puertollano/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/detenidos-un-hombre-y-una-mujer-por-retener-lesionar-y-agredir-sexualmente-a-una-pareja-en-puertollano/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Una brecha de seguridad en la Universidad de Córdoba expone datos de alumnos y profesores",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/una-brecha-de-seguridad-en-la-universidad-de-cordoba-expone-datos-de-alumnos-y-profesores/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/una-brecha-de-seguridad-en-la-universidad-de-cordoba-expone-datos-de-alumnos-y-profesores/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "El BOE publica la prórroga del 'escudo antiopas' hasta el 31 de diciembre de 2027",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/el-boe-publica-la-prorroga-del-escudo-antiopas-hasta-el-31-de-diciembre-de-2027/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/el-boe-publica-la-prorroga-del-escudo-antiopas-hasta-el-31-de-diciembre-de-2027/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Claudio Cosano reveló cuál es el color tendencia para 2027 que lucieron la mamá de De Paul, Anto Roccuzzo y Jimena Barón",
-   "link": "https://www.lanacion.com.ar/espectaculos/claudio-cosano-revelo-cual-es-el-color-tendencia-para-2027-que-lucieron-la-mama-de-de-paul-anto-nid21122026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/espectaculos/claudio-cosano-revelo-cual-es-el-color-tendencia-para-2027-que-lucieron-la-mama-de-de-paul-anto-nid21122026/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Una investigación permite detectar signos asociados al infarto con un reloj inteligente",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/una-investigacion-permite-detectar-signos-asociados-al-infarto-con-un-reloj-inteligente/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/una-investigacion-permite-detectar-signos-asociados-al-infarto-con-un-reloj-inteligente/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "El municipio fronterizo de Portbou logra el reconocimiento de Lugar de Memoria Democrática",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-municipio-fronterizo-de-portbou-logra-el-reconocimiento-de-lugar-de-memoria-democratica/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-municipio-fronterizo-de-portbou-logra-el-reconocimiento-de-lugar-de-memoria-democratica/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cayetana Guillén Cuervo, discreta ante el delicado momento que atraviesa Amaia Montero: \"La quiero muchísimo\"",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/cayetana-guillen-cuervo-discreta-ante-el-delicado-momento-que-atraviesa-amaia-montero-la-quiero-muchisimo/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/cayetana-guillen-cuervo-discreta-ante-el-delicado-momento-que-atraviesa-amaia-montero-la-quiero-muchisimo/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Irán confirma que la explosión de vehículos con dos muertos en Teherán fue un atentado",
-   "link": "https://www.infobae.com/america/agencias/2026/12/22/iran-confirma-que-la-explosion-de-vehiculos-con-dos-muertos-en-teheran-fue-un-atentado/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2026/12/22/iran-confirma-que-la-explosion-de-vehiculos-con-dos-muertos-en-teheran-fue-un-atentado/"
-    }
-   ],
-   "horas": 0.8
+   "horas": 0.0
   },
   {
    "tema": "esp",
-   "titulo": "Traffic NO2 pollution has halved in UK cities in a decade",
-   "link": "https://phys.org/news/2026-12-traffic-nosub2sub-pollution-halved-uk.html",
+   "titulo": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
+   "link": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
    "medios": 1,
    "fuentes": [
     {
      "n": "Phys.org",
-     "link": "https://phys.org/news/2026-12-traffic-nosub2sub-pollution-halved-uk.html"
+     "link": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html"
     }
    ],
-   "horas": 0.8
+   "horas": 0.0
+  },
+  {
+   "tema": "esp",
+   "titulo": "6 apps that encourage family bonding during school breaks",
+   "link": "https://phys.org/news/2026-12-apps-family-bonding-school.html",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Phys.org",
+     "link": "https://phys.org/news/2026-12-apps-family-bonding-school.html"
+    }
+   ],
+   "horas": 0.0
   },
   {
    "tema": "arg",
-   "titulo": "“¿Quiénes son y dónde están las heridas de estas personas?”, Andrew Garfield definió cómo Artificial retrata a los creadores de tecnología",
-   "link": "https://www.infobae.com/entretenimiento/2026/12/22/quienes-son-y-donde-estan-las-heridas-de-estas-personas-andrew-garfield-definio-como-artificial-retrata-a-los-creadores-de-tecnologia/",
+   "titulo": "La historia del 11.076, el número escogido por el cumpleaños de un trabajador que ha repartido 580 millones en Aranda de Duero",
+   "link": "https://www.infobae.com/espana/2026/12/22/la-historia-del-11076-el-numero-escogido-por-el-cumpleanos-de-un-trabajador-que-ha-repartido-580-millones-en-aranda-de-duero/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/entretenimiento/2026/12/22/quienes-son-y-donde-estan-las-heridas-de-estas-personas-andrew-garfield-definio-como-artificial-retrata-a-los-creadores-de-tecnologia/"
+     "link": "https://www.infobae.com/espana/2026/12/22/la-historia-del-11076-el-numero-escogido-por-el-cumpleanos-de-un-trabajador-que-ha-repartido-580-millones-en-aranda-de-duero/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.0
   },
   {
    "tema": "arg",
-   "titulo": "Danny DeVito habló sobre trabajar con sus hijos en Drag: “Ahora ellos son los jefes y sigo órdenes muy bien”",
-   "link": "https://www.infobae.com/entretenimiento/2026/12/22/danny-devito-hablo-sobre-trabajar-con-sus-hijos-en-drag-ahora-ellos-son-los-jefes-y-sigo-ordenes-muy-bien/",
+   "titulo": "Se sortea el fixture de los torneos de Primera División de 2027: todo lo que hay que saber",
+   "link": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/entretenimiento/2026/12/22/danny-devito-hablo-sobre-trabajar-con-sus-hijos-en-drag-ahora-ellos-son-los-jefes-y-sigo-ordenes-muy-bien/"
+     "link": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
+  },
+  {
+   "tema": "fut",
+   "titulo": "El equipo de Juanfer Quintero y su interés por un referente de River",
+   "link": "https://www.ole.com.ar/river-plate/river-plate-independiente-medellin-interes-lucas-martinez-quarta_0_FkH9V4Tneu.html",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Olé",
+     "link": "https://www.ole.com.ar/river-plate/river-plate-independiente-medellin-interes-lucas-martinez-quarta_0_FkH9V4Tneu.html"
+    }
+   ],
+   "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "¿Cada cuánto usar una mascarilla capilar según el tipo de pelo?",
-   "link": "https://www.infobae.com/tendencias/2026/12/22/cada-cuanto-usar-una-mascarilla-capilar-segun-el-tipo-de-pelo/",
+   "titulo": "Ley de Bienestar Animal es oficial: publican lineamientos en el DOF a más de un mes de su aprobación",
+   "link": "https://www.infobae.com/mexico/2026/12/22/ley-de-bienestar-animal-es-oficial-publican-lineamientos-en-el-dof-a-mas-de-un-mes-de-su-aprobacion/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/tendencias/2026/12/22/cada-cuanto-usar-una-mascarilla-capilar-segun-el-tipo-de-pelo/"
+     "link": "https://www.infobae.com/mexico/2026/12/22/ley-de-bienestar-animal-es-oficial-publican-lineamientos-en-el-dof-a-mas-de-un-mes-de-su-aprobacion/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "Cómo prepararse para una consulta médica: claves para explicar síntomas y dudas de forma clara",
-   "link": "https://www.infobae.com/tendencias/2026/12/22/como-prepararse-para-una-consulta-medica-claves-para-explicar-sintomas-y-dudas-de-forma-clara/",
+   "titulo": "Muerte de mexicano bajo custodia de ICE en Tennessee es indignante: Gobierno analiza más medidas para defender a connaciones en EEUU",
+   "link": "https://www.infobae.com/mexico/2026/12/22/muerte-de-mexicano-bajo-custodia-de-ice-en-tennessee-es-indignante-gobierno-analiza-mas-medidas-para-defender-a-connaciones-en-eeuu/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/tendencias/2026/12/22/como-prepararse-para-una-consulta-medica-claves-para-explicar-sintomas-y-dudas-de-forma-clara/"
+     "link": "https://www.infobae.com/mexico/2026/12/22/muerte-de-mexicano-bajo-custodia-de-ice-en-tennessee-es-indignante-gobierno-analiza-mas-medidas-para-defender-a-connaciones-en-eeuu/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "¿Cuáles son los primeros y últimos países del mundo en recibir la Navidad?",
-   "link": "https://www.infobae.com/america/mundo/2026/12/22/cuales-son-los-primeros-y-ultimos-paises-del-mundo-en-recibir-la-navidad/",
+   "titulo": "“Mamá me prometió el piso”: el error al repartir una herencia que puede enfrentar a hermanos y destruir una familia",
+   "link": "https://www.infobae.com/espana/2026/12/22/mama-me-prometio-el-piso-el-error-al-repartir-una-herencia-que-puede-enfrentar-a-hermanos-y-destruir-una-familia/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2026/12/22/cuales-son-los-primeros-y-ultimos-paises-del-mundo-en-recibir-la-navidad/"
+     "link": "https://www.infobae.com/espana/2026/12/22/mama-me-prometio-el-piso-el-error-al-repartir-una-herencia-que-puede-enfrentar-a-hermanos-y-destruir-una-familia/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "Científicos grabaron por primera vez en tiempo real cómo se derrumba el lecho marino",
-   "link": "https://www.infobae.com/america/medio-ambiente/2026/12/22/cientificos-grabaron-por-primera-vez-en-tiempo-real-como-se-derrumba-el-lecho-marino/",
+   "titulo": "Una mujer recibió la primera terapia génica de dosis única contra la diabetes tipo 1 en un ensayo clínico",
+   "link": "https://www.infobae.com/salud/ciencia/2026/12/22/una-mujer-recibio-la-primera-terapia-genica-de-dosis-unica-contra-la-diabetes-tipo-1-en-un-ensayo-clinico/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/medio-ambiente/2026/12/22/cientificos-grabaron-por-primera-vez-en-tiempo-real-como-se-derrumba-el-lecho-marino/"
+     "link": "https://www.infobae.com/salud/ciencia/2026/12/22/una-mujer-recibio-la-primera-terapia-genica-de-dosis-unica-contra-la-diabetes-tipo-1-en-un-ensayo-clinico/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "Crean un modelo de IA que podría detectar el envejecimiento y el riesgo cardíacos con hasta 20 años de anticipación",
-   "link": "https://www.infobae.com/salud/ciencia/2026/12/22/crean-un-modelo-de-ia-que-podria-detectar-el-envejecimiento-y-el-riesgo-cardiacos-con-hasta-20-anos-de-anticipacion/",
+   "titulo": "Luisa Fernanda W responde a las críticas por bromear con los nombres de las ex de Pipe Bueno para su futura hija: “La cantidad de inseguras que hay”",
+   "link": "https://www.infobae.com/colombia/2026/12/22/luisa-fernanda-w-responde-a-las-criticas-por-bromear-con-los-nombres-de-las-ex-de-pipe-bueno-para-su-futura-hija-la-cantidad-de-inseguras-que-hay/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/salud/ciencia/2026/12/22/crean-un-modelo-de-ia-que-podria-detectar-el-envejecimiento-y-el-riesgo-cardiacos-con-hasta-20-anos-de-anticipacion/"
+     "link": "https://www.infobae.com/colombia/2026/12/22/luisa-fernanda-w-responde-a-las-criticas-por-bromear-con-los-nombres-de-las-ex-de-pipe-bueno-para-su-futura-hija-la-cantidad-de-inseguras-que-hay/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "Una novela de 1855, un hotel con inspiración literaria y el único pueblo inglés con un signo en su nombre: así es Westward Ho!",
-   "link": "https://www.infobae.com/america/mundo/2026/12/22/una-novela-de-1855-un-hotel-con-inspiracion-literaria-y-el-unico-pueblo-ingles-con-un-signo-en-su-nombre-asi-es-westward-ho/",
+   "titulo": "Brasil y Marruecos empataron 1-1 en un atractivo partido del Grupo C en el Mundial 2026",
+   "link": "https://www.infobae.com/deportes/2026/06/13/brasil-vs-marruecos-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2026/12/22/una-novela-de-1855-un-hotel-con-inspiracion-literaria-y-el-unico-pueblo-ingles-con-un-signo-en-su-nombre-asi-es-westward-ho/"
+     "link": "https://www.infobae.com/deportes/2026/06/13/brasil-vs-marruecos-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "10 alimentos recomendados después de los 50 años para cuidar la salud y prevenir enfermedades",
-   "link": "https://www.infobae.com/salud/2026/12/22/10-alimentos-recomendados-despues-de-los-50-anos-para-cuidar-la-salud-y-prevenir-enfermedades/",
+   "titulo": "Saiz critica que Álvarez de Toledo presida el Congreso dada su falta de \"tono conciliador\"",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/saiz-critica-que-alvarez-de-toledo-presida-el-congreso-dada-su-falta-de-tono-conciliador/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/salud/2026/12/22/10-alimentos-recomendados-despues-de-los-50-anos-para-cuidar-la-salud-y-prevenir-enfermedades/"
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/saiz-critica-que-alvarez-de-toledo-presida-el-congreso-dada-su-falta-de-tono-conciliador/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
+  },
+  {
+   "tema": "loc",
+   "titulo": "Borrador ficha Chacarita",
+   "link": "https://www.quepasaweb.com.ar/borrador-ficha-chacarita/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Noticias de la Zona Norte",
+     "link": "https://www.quepasaweb.com.ar/borrador-ficha-chacarita/"
+    }
+   ],
+   "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "Desapareció cuando jugaba en el jardín de una casa hace 12 años y nunca más lo encontraron: el caso que aún desconcierta a Australia",
-   "link": "https://www.infobae.com/america/mundo/2026/12/22/desaparecio-cuando-jugaba-en-el-jardin-de-una-casa-hace-12-anos-y-nunca-mas-lo-encontraron-el-caso-que-sigue-desconcertando-a-australia/",
+   "titulo": "Marta, enfermera premiada que prometió llevar a 170 mayores a Benidorm si tocaba su décimo",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/marta-enfermera-premiada-que-prometio-llevar-a-170-mayores-a-benidorm-si-tocaba-su-decimo/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2026/12/22/desaparecio-cuando-jugaba-en-el-jardin-de-una-casa-hace-12-anos-y-nunca-mas-lo-encontraron-el-caso-que-sigue-desconcertando-a-australia/"
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/marta-enfermera-premiada-que-prometio-llevar-a-170-mayores-a-benidorm-si-tocaba-su-decimo/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "Qué es el árbol de la vida y cómo la extinción de los dinosaurios afectó la evolución de las especies",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/22/que-es-el-arbol-de-la-vida-y-como-la-extincion-de-los-dinosaurios-afecto-la-evolucion-de-las-especies/",
+   "titulo": "Aumento salarial: desde cuándo debe reflejarse en nómina y a quiénes aplica",
+   "link": "https://www.infobae.com/mexico/2026/12/22/aumento-salarial-desde-cuando-debe-reflejarse-en-nomina-y-a-quienes-aplica/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/ciencia-america/2026/12/22/que-es-el-arbol-de-la-vida-y-como-la-extincion-de-los-dinosaurios-afecto-la-evolucion-de-las-especies/"
+     "link": "https://www.infobae.com/mexico/2026/12/22/aumento-salarial-desde-cuando-debe-reflejarse-en-nomina-y-a-quienes-aplica/"
     }
    ],
-   "horas": 0.8
+   "horas": 0.1
+  },
+  {
+   "tema": "arg",
+   "titulo": "Feijóo sobre Álvarez de Toledo y Rollán: la \"reconstrucción\" nacional exige los mejores",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/feijoo-sobre-alvarez-de-toledo-y-rollan-la-reconstruccion-nacional-exige-los-mejores/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/feijoo-sobre-alvarez-de-toledo-y-rollan-la-reconstruccion-nacional-exige-los-mejores/"
+    }
+   ],
+   "horas": 0.1
+  },
+  {
+   "tema": "mundo",
+   "titulo": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC uno de los senadores demócratas más destacados",
+   "link": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "BBC Mundo",
+     "link": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "horas": 0.1
+  },
+  {
+   "tema": "arg",
+   "titulo": "Prisión sin fianza para la viuda y la cuñada del ganadero asesinado en Ribadesella",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/prision-sin-fianza-para-la-viuda-y-la-cunada-del-ganadero-asesinado-en-ribadesella/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/prision-sin-fianza-para-la-viuda-y-la-cunada-del-ganadero-asesinado-en-ribadesella/"
+    }
+   ],
+   "horas": 0.1
+  },
+  {
+   "tema": "arg",
+   "titulo": "El Salvador proyecta un récord de 14 mil millones de dólares en exportaciones totales al cierre del 2026",
+   "link": "https://www.infobae.com/el-salvador/2026/12/22/el-salvador-proyecta-un-record-de-14-mil-millones-de-dolares-en-exportaciones-totales-al-cierre-del-2026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/el-salvador/2026/12/22/el-salvador-proyecta-un-record-de-14-mil-millones-de-dolares-en-exportaciones-totales-al-cierre-del-2026/"
+    }
+   ],
+   "horas": 0.1
+  },
+  {
+   "tema": "arg",
+   "titulo": "Infografías del martes 22 de diciembre de 2026",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/infografias-del-martes-22-de-diciembre-de-2026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/infografias-del-martes-22-de-diciembre-de-2026/"
+    }
+   ],
+   "horas": 0.1
+  },
+  {
+   "tema": "arg",
+   "titulo": "El Congreso aprueba ayudas al transporte público en 2027 con un coste de 1.200 millones",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-congreso-aprueba-ayudas-al-transporte-publico-en-2027-con-un-coste-de-1200-millones/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-congreso-aprueba-ayudas-al-transporte-publico-en-2027-con-un-coste-de-1200-millones/"
+    }
+   ],
+   "horas": 0.1
+  },
+  {
+   "tema": "arg",
+   "titulo": "Capturan en Costa Rica a un panameño que se disfrazó de mujer para evadir a las autoridades",
+   "link": "https://www.infobae.com/panama/2026/12/22/capturan-en-costa-rica-a-un-panameno-que-se-disfrazo-de-mujer-para-evadir-a-las-autoridades/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/panama/2026/12/22/capturan-en-costa-rica-a-un-panameno-que-se-disfrazo-de-mujer-para-evadir-a-las-autoridades/"
+    }
+   ],
+   "horas": 0.1
+  },
+  {
+   "tema": "arg",
+   "titulo": "Armengol se despide del Congreso con un agradecimiento a los diputados y los trabajadores",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/armengol-se-despide-del-congreso-con-un-agradecimiento-a-los-diputados-y-los-trabajadores/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/armengol-se-despide-del-congreso-con-un-agradecimiento-a-los-diputados-y-los-trabajadores/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Cyber Wow: ofertas en productos de cuidado personal como shampoos, acondicionadores o jabones del 13 al 16 de julio",
+   "link": "https://www.infobae.com/america/inhouse/2026/07/13/cyber-wow-ofertas-en-productos-de-cuidado-personal-como-shampoos-acondicionadores-o-jabones-del-13-al-16-de-julio/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/inhouse/2026/07/13/cyber-wow-ofertas-en-productos-de-cuidado-personal-como-shampoos-acondicionadores-o-jabones-del-13-al-16-de-julio/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "“Mirtha no se va”: el canto de los invitados que emocionó a la conductora en su despedida de la TV",
+   "link": "https://www.lanacion.com.ar/espectaculos/personajes/mirtha-no-se-va-el-canto-de-los-invitados-que-emociono-a-la-conductora-en-su-despedida-de-la-tv-nid22122026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/espectaculos/personajes/mirtha-no-se-va-el-canto-de-los-invitados-que-emociono-a-la-conductora-en-su-despedida-de-la-tv-nid22122026/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Ingresa en prisión el detenido por una agresión mortal en una zona de ocio de Salamanca",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/ingresa-en-prision-el-detenido-por-una-agresion-mortal-en-una-zona-de-ocio-de-salamanca/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/ingresa-en-prision-el-detenido-por-una-agresion-mortal-en-una-zona-de-ocio-de-salamanca/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Farmacéuticos urgen frenar la proliferación de webs que tratan medicamentos como mercancía",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/farmaceuticos-urgen-frenar-la-proliferacion-de-webs-que-tratan-medicamentos-como-mercancia/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/farmaceuticos-urgen-frenar-la-proliferacion-de-webs-que-tratan-medicamentos-como-mercancia/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Elena Rose lleva “cosita linda” a Le Défilé en París junto a Eva Longoria, Anitta y otras figuras latinas",
+   "link": "https://www.infobae.com/america/inhouse/2026/09/29/elena-rose-lleva-cosita-linda-a-le-defile-en-paris-junto-a-eva-longoria-anitta-y-otras-figuras-latinas/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/inhouse/2026/09/29/elena-rose-lleva-cosita-linda-a-le-defile-en-paris-junto-a-eva-longoria-anitta-y-otras-figuras-latinas/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Francia deberá pedir prestados 340.000 millones en 2027, un nuevo récord",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/francia-debera-pedir-prestados-340000-millones-en-2027-un-nuevo-record/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2026/12/22/francia-debera-pedir-prestados-340000-millones-en-2027-un-nuevo-record/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Kenia extrema la vigilancia fronteriza a un día de declarar al país libre de ébola",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/kenia-extrema-la-vigilancia-fronteriza-a-un-dia-de-declarar-al-pais-libre-de-ebola/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2026/12/22/kenia-extrema-la-vigilancia-fronteriza-a-un-dia-de-declarar-al-pais-libre-de-ebola/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "YouTube ya está en Android Auto y estos son los primeros vehículos compatibles",
+   "link": "https://www.infobae.com/tecno/2026/12/22/youtube-ya-esta-en-android-auto-y-estos-son-los-primeros-vehiculos-en-ser-compatibles-con-la-aplicacion/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/tecno/2026/12/22/youtube-ya-esta-en-android-auto-y-estos-son-los-primeros-vehiculos-en-ser-compatibles-con-la-aplicacion/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "¿Qué universidad destaca en reputación ante empleadores en el ranking QS 2027?",
+   "link": "https://www.infobae.com/america/inhouse/2026/11/12/que-universidad-destaca-en-reputacion-ante-empleadores-en-el-ranking-qs-2027/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/inhouse/2026/11/12/que-universidad-destaca-en-reputacion-ante-empleadores-en-el-ranking-qs-2027/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "México anuncia más de 80 nuevas rutas aéreas comerciales tras récord turístico en 2026",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/mexico-anuncia-mas-de-80-nuevas-rutas-aereas-comerciales-tras-record-turistico-en-2026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2026/12/22/mexico-anuncia-mas-de-80-nuevas-rutas-aereas-comerciales-tras-record-turistico-en-2026/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Sanidad gazatí identifica a una enfermera entre los cinco fallecidos en ataques israelíes",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/sanidad-gazati-identifica-a-una-enfermera-entre-los-cinco-fallecidos-en-ataques-israelies/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2026/12/22/sanidad-gazati-identifica-a-una-enfermera-entre-los-cinco-fallecidos-en-ataques-israelies/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Dos mineras chocan por un yacimiento de oro en Venezuela y Trump queda en medio de la disputa",
+   "link": "https://noticiasargentinas.com/internacionales/dos-mineras-chocan-por-un-yacimiento-de-oro-en-venezuela-y-trump-queda-en-medio-de-la-disputa_a6b2a8761eb91485e9688fcb0",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/internacionales/dos-mineras-chocan-por-un-yacimiento-de-oro-en-venezuela-y-trump-queda-en-medio-de-la-disputa_a6b2a8761eb91485e9688fcb0"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Presidencia confirmó que Abelardo de la Espriella y la primera dama Ana Lucía Pineda se someterán a exámenes médicos: por qué motivo",
+   "link": "https://www.infobae.com/colombia/2026/12/22/presidencia-confirmo-que-abelardo-de-la-espriella-y-la-primera-dama-ana-lucia-pineda-se-someteran-a-examenes-medicos-por-que-motivo/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/colombia/2026/12/22/presidencia-confirmo-que-abelardo-de-la-espriella-y-la-primera-dama-ana-lucia-pineda-se-someteran-a-examenes-medicos-por-que-motivo/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "La UFEC propone que el Centro de Tenis Vall d'Hebron lleve el nombre de Pasqual Maragall",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/la-ufec-propone-que-el-centro-de-tenis-vall-dhebron-lleve-el-nombre-de-pasqual-maragall/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/la-ufec-propone-que-el-centro-de-tenis-vall-dhebron-lleve-el-nombre-de-pasqual-maragall/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Así fue la última ceremonia inaugural del Mundial 2026 en los Estados Unidos",
+   "link": "https://www.infobae.com/deportes/2026/06/12/la-tercera-ceremonia-del-mundial-2026-en-vivo-estados-unidos-cerrara-la-fiesta-de-inauguraciones/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/deportes/2026/06/12/la-tercera-ceremonia-del-mundial-2026-en-vivo-estados-unidos-cerrara-la-fiesta-de-inauguraciones/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Perasovic: Me gustaría que Faried se quedara",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/perasovic-me-gustaria-que-faried-se-quedara/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/perasovic-me-gustaria-que-faried-se-quedara/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Proteínas, creatinas y vitaminas: tienda especializada anuncia descuentos exclusivos por Black Friday",
+   "link": "https://www.infobae.com/america/inhouse/2026/11/24/proteinas-creatinas-y-vitaminas-tienda-especializada-anuncia-descuentos-exclusivos-por-black-friday/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/inhouse/2026/11/24/proteinas-creatinas-y-vitaminas-tienda-especializada-anuncia-descuentos-exclusivos-por-black-friday/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "El Málaga aprueba las cuentas de la pasada temporada con unas perdidas de 2 millones",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-malaga-aprueba-las-cuentas-de-la-pasada-temporada-con-unas-perdidas-de-2-millones/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/el-malaga-aprueba-las-cuentas-de-la-pasada-temporada-con-unas-perdidas-de-2-millones/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "65.539, el tercer premio del Sorteo de Navidad: 56 millones de euros para Benavente y décimos devueltos",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/65539-el-tercer-premio-del-sorteo-de-navidad-56-millones-de-euros-para-benavente-y-decimos-devueltos/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2026/12/22/65539-el-tercer-premio-del-sorteo-de-navidad-56-millones-de-euros-para-benavente-y-decimos-devueltos/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Triplex de la Once sorteo 3: Resultados de hoy 22 diciembre",
+   "link": "https://www.infobae.com/espana/2026/12/22/triplex-de-la-once-sorteo-3-resultados-de-hoy-22-diciembre/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/2026/12/22/triplex-de-la-once-sorteo-3-resultados-de-hoy-22-diciembre/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Presentan nueva campaña navideña ante más de 700 representantes comerciales en Lima",
+   "link": "https://www.infobae.com/america/inhouse/2026/11/26/presentan-nueva-campana-navidena-ante-mas-de-700-representantes-comerciales-en-lima/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/inhouse/2026/11/26/presentan-nueva-campana-navidena-ante-mas-de-700-representantes-comerciales-en-lima/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "César Acuña recibe doctorado honoris causa de universidad mexicana",
+   "link": "https://www.infobae.com/america/inhouse/2026/11/30/cesar-acuna-recibe-doctorado-honoris-causa-de-universidad-mexicana/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/inhouse/2026/11/30/cesar-acuna-recibe-doctorado-honoris-causa-de-universidad-mexicana/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Nigeria cierra parte de su frontera con Níger para impedir la entrada de nómadas árabes de la tribu mahamid",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/nigeria-cierra-parte-de-su-frontera-con-niger-para-impedir-la-entrada-de-nomadas-arabes-de-la-tribu-mahamid/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2026/12/22/nigeria-cierra-parte-de-su-frontera-con-niger-para-impedir-la-entrada-de-nomadas-arabes-de-la-tribu-mahamid/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "El acuerdo comercial con Estados Unidos: expertos advierten que es “asimétrico”, que dañará el Mercosur y condicionará el vínculo con China",
+   "link": "https://www.lanacion.com.ar/politica/el-acuerdo-comercial-con-estados-unidos-expertos-advierten-que-es-asimetrico-que-danara-el-mercosur-nid22122026/",
+   "medios": 3,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/politica/el-acuerdo-comercial-con-estados-unidos-expertos-advierten-que-es-asimetrico-que-danara-el-mercosur-nid22122026/"
+    },
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/economia/2026/12/22/que-es-el-arti-los-puntos-clave-del-acuerdo-comercial-entre-argentina-y-los-eeuu-que-trata-hoy-el-senado/"
+    },
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/politica/senado--se-cayo-la-sesion-en-la-que-se-iba-a-debatir-el-acuerdo-entre-la-argentina-y-estados-unidos_a6b2a957eeb91485e968a4fcf"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Costa Rica acumula 828 homicidios: 15 cantones no registran asesinatos en 2026",
+   "link": "https://www.infobae.com/costa-rica/2026/12/22/costa-rica-acumula-828-homicidios-15-cantones-no-registran-asesinatos-en-2026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/costa-rica/2026/12/22/costa-rica-acumula-828-homicidios-15-cantones-no-registran-asesinatos-en-2026/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Pacheta da una semana de vacaciones navideñas a su plantilla",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/22/pacheta-da-una-semana-de-vacaciones-navidenas-a-su-plantilla/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2026/12/22/pacheta-da-una-semana-de-vacaciones-navidenas-a-su-plantilla/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "COAR 2027: ¿Qué se necesita para postular a uno de los colegios de alto rendimiento del Perú?",
+   "link": "https://www.infobae.com/peru/2026/12/22/coar-2027-que-se-necesita-para-postular-a-uno-de-los-colegios-de-alto-rendimiento-del-peru/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/peru/2026/12/22/coar-2027-que-se-necesita-para-postular-a-uno-de-los-colegios-de-alto-rendimiento-del-peru/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Bertín Osborne da la cara y explica su enfado por su portada con Gabriela Guillén: \"Hay cosas que no se deben hacer\"",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/bertin-osborne-da-la-cara-y-explica-su-enfado-por-su-portada-con-gabriela-guillen-hay-cosas-que-no-se-deben-hacer/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2026/12/22/bertin-osborne-da-la-cara-y-explica-su-enfado-por-su-portada-con-gabriela-guillen-hay-cosas-que-no-se-deben-hacer/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "fut",
+   "titulo": "La declaración que alimenta la ilusión por el regreso de Benzema a Francia",
+   "link": "https://www.ole.com.ar/futbol-internacional/francia/declaracion-alimenta-ilusion-regreso-karim-benzema-francia-olympique-lyon_0_oBTDfYEoOX.html",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Olé",
+     "link": "https://www.ole.com.ar/futbol-internacional/francia/declaracion-alimenta-ilusion-regreso-karim-benzema-francia-olympique-lyon_0_oBTDfYEoOX.html"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "fut",
+   "titulo": "Guillermo Barros Schelotto firma su salida de Vélez y Racing ya prepara su presentación",
+   "link": "https://www.ole.com.ar/racing/racing-velez-guillermo-barros-schelotto_0_1iKicQ1PWM.html",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Olé",
+     "link": "https://www.ole.com.ar/racing/racing-velez-guillermo-barros-schelotto_0_1iKicQ1PWM.html"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Emergencia en Paraguay: las inundaciones dejan 25 muertos y el río amenaza con superar su récord histórico en Asunción",
+   "link": "https://www.lanacion.com.ar/el-mundo/emergencia-en-paraguay-las-inundaciones-dejan-25-muertos-y-el-rio-amenaza-con-superar-su-record-nid22122026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/el-mundo/emergencia-en-paraguay-las-inundaciones-dejan-25-muertos-y-el-rio-amenaza-con-superar-su-record-nid22122026/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "República Dominicana separó a más de 500 policías por \"corrupción\" en cuatro meses",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/22/republica-dominicana-separo-a-mas-de-500-policias-por-corrupcion-en-cuatro-meses/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/republica-dominicana/2026/12/22/republica-dominicana-separo-a-mas-de-500-policias-por-corrupcion-en-cuatro-meses/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "CIDH documenta un patrón de criminalización judicial en Guatemala: este es el caso homologado",
+   "link": "https://www.infobae.com/guatemala/2026/12/22/cidh-documenta-un-patron-de-criminalizacion-judicial-en-guatemala-este-es-el-caso-homologado/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/guatemala/2026/12/22/cidh-documenta-un-patron-de-criminalizacion-judicial-en-guatemala-este-es-el-caso-homologado/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Cuba enfrenta su año más difícil en décadas con un sistema de salud al límite, advierten organismos internacionales",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/22/cuba-enfrenta-su-ano-mas-dificil-en-decadas-con-un-sistema-de-salud-al-limite-advierten-organismos-internacionales/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/america-latina/2026/12/22/cuba-enfrenta-su-ano-mas-dificil-en-decadas-con-un-sistema-de-salud-al-limite-advierten-organismos-internacionales/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Ernesto Tenembaum deja Radio con vos: “Imaginaba que iba a terminar de esta manera”",
+   "link": "https://www.lanacion.com.ar/espectaculos/radio/ernesto-tenembaum-deja-radio-con-vos-me-desvinculo-de-esta-radio-que-quiero-tanto-nid22122026/",
+   "medios": 2,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/espectaculos/radio/ernesto-tenembaum-deja-radio-con-vos-me-desvinculo-de-esta-radio-que-quiero-tanto-nid22122026/"
+    },
+    {
+     "n": "Clarín",
+     "link": "https://www.clarin.com/espectaculos/despido-alejandro-bercovich-ernesto-tenembaum-confirmo-dejara-radio-vos-crece-crisis-emisora_0_twEBWheguN.html"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "f1",
+   "titulo": "Jack Doohan lands new seat after lost F1 opportunity",
+   "link": "https://racingnews365.com/jack-doohan-lands-new-seat-after-lost-f1-opportunity",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "RacingNews365",
+     "link": "https://racingnews365.com/jack-doohan-lands-new-seat-after-lost-f1-opportunity"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "PAMI Santa Cruz: piden citar a una testigo bajo reserva de identidad",
+   "link": "https://www.infobae.com/politica/2026/12/22/pami-santa-cruz-piden-citar-a-una-testigo-bajo-reserva-de-identidad/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/politica/2026/12/22/pami-santa-cruz-piden-citar-a-una-testigo-bajo-reserva-de-identidad/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "“Si mis ojos están abiertos, estoy filmando porque el tiempo es dinero”: MrBeast explicó cómo organiza las jornadas de sus producciones millonarias",
+   "link": "https://www.infobae.com/entretenimiento/2026/12/22/si-mis-ojos-estan-abiertos-estoy-filmando-porque-el-tiempo-es-dinero-mrbeast-explico-como-organiza-las-jornadas-de-sus-producciones-millonarias/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/entretenimiento/2026/12/22/si-mis-ojos-estan-abiertos-estoy-filmando-porque-el-tiempo-es-dinero-mrbeast-explico-como-organiza-las-jornadas-de-sus-producciones-millonarias/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Mercado de fichajes Liga BetPlay - EN VIVO: minuto a minuto de los movimientos de jugadores en el FPC",
+   "link": "https://www.infobae.com/colombia/deportes/2026/12/22/mercado-de-fichajes-liga-betplay-en-vivo-minuto-a-minuto-de-los-movimientos-de-jugadores-en-el-fpc/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/colombia/deportes/2026/12/22/mercado-de-fichajes-liga-betplay-en-vivo-minuto-a-minuto-de-los-movimientos-de-jugadores-en-el-fpc/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Nancy Pazos habló sin filtros sobre su retoque estético: “Parezco de 30 y pico”",
+   "link": "https://www.infobae.com/teleshow/2026/12/22/nancy-pazos-hablo-sin-filtros-sobre-su-retoque-estetico-parezco-de-30-y-pico/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/teleshow/2026/12/22/nancy-pazos-hablo-sin-filtros-sobre-su-retoque-estetico-parezco-de-30-y-pico/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "EE.UU. desplegará más marines a Guantánamo en medio de la creciente tensión con Cuba",
+   "link": "https://www.lanacion.com.ar/el-mundo/eeuu-desplegara-mas-marines-a-guantanamo-en-medio-de-la-creciente-tension-con-cuba-nid22122026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/el-mundo/eeuu-desplegara-mas-marines-a-guantanamo-en-medio-de-la-creciente-tension-con-cuba-nid22122026/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Revelan los testimonios por los que la JEP llamó a juicio a Pablo Catatumbo, exjefe de las extintas Farc: “Que los rezáramos porque no iban a entregar los cuerpos”",
+   "link": "https://www.infobae.com/colombia/2026/12/22/revelan-los-testimonios-por-los-que-la-jep-llamo-a-juicio-a-pablo-catatumbo-exjefe-de-las-extintas-farc-que-los-rezaramos-porque-no-iban-a-entregar-los-cuerpos/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/colombia/2026/12/22/revelan-los-testimonios-por-los-que-la-jep-llamo-a-juicio-a-pablo-catatumbo-exjefe-de-las-extintas-farc-que-los-rezaramos-porque-no-iban-a-entregar-los-cuerpos/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Ya se casó: Lupillo Rivera sorprende con boda a sólo meses de conocer a su nueva esposa",
+   "link": "https://www.infobae.com/mexico/2026/12/22/ya-se-caso-lupillo-rivera-sorprende-con-boda-a-solo-meses-de-conocer-a-su-nueva-esposa/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/mexico/2026/12/22/ya-se-caso-lupillo-rivera-sorprende-con-boda-a-solo-meses-de-conocer-a-su-nueva-esposa/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Fixture de Universitario por la Fase 2 de la Liga Peruana de Vóley 2026/27: los duelos de las ‘pumas’ rumbo al título nacional",
+   "link": "https://www.infobae.com/peru/deportes/2026/12/22/fixture-de-universitario-por-la-fase-2-de-la-liga-peruana-de-voley-202627-los-duelos-de-las-pumas-rumbo-al-titulo-nacional/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/peru/deportes/2026/12/22/fixture-de-universitario-por-la-fase-2-de-la-liga-peruana-de-voley-202627-los-duelos-de-las-pumas-rumbo-al-titulo-nacional/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Demócratas de EE. UU. acusaron a Trump de “conspirar” para iniciar una operación militar en Cuba",
+   "link": "https://noticiasargentinas.com/internacionales/democratas-de-ee--uu--acusaron-a-trump-de--conspirar--para-iniciar-una-operacion-militar-en-cuba-_a6b2a84deeb91485e9688ceba",
+   "medios": 2,
+   "fuentes": [
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/internacionales/democratas-de-ee--uu--acusaron-a-trump-de--conspirar--para-iniciar-una-operacion-militar-en-cuba-_a6b2a84deeb91485e9688ceba"
+    },
+    {
+     "n": "DW Español",
+     "link": "https://www.dw.com/es/acusan-a-trump-de-conspirar-para-lanzar-operación-militar-en-cuba/a-80273351?maca=spa-rss-sp-all-1122-rdf"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Reestructuración: el Gobierno reorganizó la Secretaría de Agricultura y redujo la jerarquía de varias áreas",
+   "link": "https://www.lanacion.com.ar/economia/campo/reestructuracion-el-gobierno-reorganizo-la-secretaria-de-agricultura-y-redujo-la-jerarquia-de-varias-nid22122026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/economia/campo/reestructuracion-el-gobierno-reorganizo-la-secretaria-de-agricultura-y-redujo-la-jerarquia-de-varias-nid22122026/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Vacuna contra el dengue: conoce dónde inmunizarse gratis este 26 y 27 de diciembre en Lima",
+   "link": "https://www.infobae.com/peru/2026/12/22/vacuna-contra-el-dengue-conoce-donde-inmunizarse-gratis-este-26-y-27-de-diciembre-en-lima/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/peru/2026/12/22/vacuna-contra-el-dengue-conoce-donde-inmunizarse-gratis-este-26-y-27-de-diciembre-en-lima/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Lev Tahor: la historia de la secta judía ultraortodoxa detrás de la extradición de Yoel Malka a México",
+   "link": "https://www.infobae.com/mexico/2026/12/22/lev-tahor-la-historia-de-la-secta-judia-ultraortodoxa-detras-de-la-extradicion-de-yoel-malka-a-mexico/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/mexico/2026/12/22/lev-tahor-la-historia-de-la-secta-judia-ultraortodoxa-detras-de-la-extradicion-de-yoel-malka-a-mexico/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Roma embellece la Villa Borghese, su 'pulmón verde' entre tesoros y caprichos históricos",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/roma-embellece-la-villa-borghese-su-pulmon-verde-entre-tesoros-y-caprichos-historicos/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2026/12/22/roma-embellece-la-villa-borghese-su-pulmon-verde-entre-tesoros-y-caprichos-historicos/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "México se consolida en el Top 3 global para inDrive Ads impulsado por el valor de su inventario y la demanda de anunciantes",
+   "link": "https://www.infobae.com/america/agencias/2026/12/22/mexico-se-consolida-en-el-top-3-global-para-indrive-ads-impulsado-por-el-valor-de-su-inventario-y-la-demanda-de-anunciantes/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2026/12/22/mexico-se-consolida-en-el-top-3-global-para-indrive-ads-impulsado-por-el-valor-de-su-inventario-y-la-demanda-de-anunciantes/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "¿Qué está pasando en el Metro y Metrobús hoy 22 de diciembre? Detenida la L2 del STC",
+   "link": "https://www.infobae.com/mexico/2026/12/22/que-esta-pasando-en-el-metro-y-metrobus-hoy-22-de-diciembre/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/mexico/2026/12/22/que-esta-pasando-en-el-metro-y-metrobus-hoy-22-de-diciembre/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Alpine confirmó cuándo presentará el nuevo monoplaza que manejará Franco Colapinto en la F1 y dio una pista de su nuevos colores para 2027",
+   "link": "https://www.infobae.com/deportes/2026/12/22/alpine-confirmo-cuando-presentara-el-nuevo-monoplaza-que-manejara-franco-colapinto-en-la-f1-y-dio-una-pista-de-su-nuevos-colores-para-2027/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/deportes/2026/12/22/alpine-confirmo-cuando-presentara-el-nuevo-monoplaza-que-manejara-franco-colapinto-en-la-f1-y-dio-una-pista-de-su-nuevos-colores-para-2027/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Un programa busca modernizar el transporte de cargas por carretera en nueve países",
+   "link": "https://www.infobae.com/movant/2026/12/21/un-programa-busca-modernizar-el-transporte-de-cargas-por-carretera-en-nueve-paises-chile-incluido/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/movant/2026/12/21/un-programa-busca-modernizar-el-transporte-de-cargas-por-carretera-en-nueve-paises-chile-incluido/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Argentina aprueba el acuerdo de libre comercio entre el Mercosur y cuatro países europeos",
+   "link": "https://www.infobae.com/movant/2026/12/21/argentina-aprueba-el-acuerdo-de-libre-comercio-entre-el-mercosur-y-cuatro-paises-europeos/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/movant/2026/12/21/argentina-aprueba-el-acuerdo-de-libre-comercio-entre-el-mercosur-y-cuatro-paises-europeos/"
+    }
+   ],
+   "horas": 0.3
   }
  ],
  "errores": [
