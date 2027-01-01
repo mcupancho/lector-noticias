@@ -1,93 +1,71 @@
 {
- "generado": "2027-01-01T09:44:55.730825+00:00",
+ "generado": "2027-01-01T15:43:51.979619+00:00",
  "top": [
   {
    "tema": "arg",
-   "titulo": "¿Hubo nuevo millonario antes de recibir el 2027? Revisa los resultados de Kábala del jueves 31 de diciembre",
-   "link": "https://www.infobae.com/peru/2027/01/01/ganadores-de-la-kabala-este-jueves-31-de-diciembre/",
-   "medios": 3,
+   "titulo": "Movilidad en Bogotá este 1 de enero en vivo: accidentes de tránsito afectan la movilidad en la vía Bogotá-Girardot",
+   "link": "https://www.infobae.com/colombia/2027/01/01/movilidad-en-bogota-este-1-de-enero-en-vivo-accidentes-de-transito-afectan-la-movilidad-en-la-via-bogota-girardot/",
+   "medios": 4,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/peru/2027/01/01/ganadores-de-la-kabala-este-jueves-31-de-diciembre/"
+     "link": "https://www.infobae.com/colombia/2027/01/01/movilidad-en-bogota-este-1-de-enero-en-vivo-accidentes-de-transito-afectan-la-movilidad-en-la-via-bogota-girardot/"
     },
     {
      "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/el-mundo/ano-nuevo-2027-en-vivo-los-festejos-en-la-argentina-y-en-el-mundo-del-31-de-diciembre-y-1-de-enero-nid31122026/"
+     "link": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid01012027/"
     },
     {
-     "n": "Noticias de la Zona Norte",
-     "link": "https://www.quepasaweb.com.ar/ano-nuevo-como-funcionaran-los-supermercados-las-estaciones-de-servicio-los-bancos-y-los-peajes-este-31-de-diciembre-y-1-de-enero-sgba/"
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-1-de-enero-de-2027_a6b3789524ee6eb55b4cc4a5c"
+    },
+    {
+     "n": "DW Español",
+     "link": "https://www.dw.com/es/13-muertos-en-gaza-tras-ataques-israelíes-en-primeras-horas-de-2027/a-80331760?maca=spa-rss-sp-all-1122-rdf"
     }
    ],
    "horas": 0.1,
-   "porque": "La cubren 3 fuentes."
+   "porque": "La cubren 4 fuentes."
   },
   {
    "tema": "arg",
-   "titulo": "Precio del oro en España hoy viernes 1 de enero: los máximos y mínimos que alcanzó el metal",
-   "link": "https://www.infobae.com/espana/2027/01/01/precio-del-oro-en-espana-hoy-viernes-1-de-enero-los-maximos-y-minimos-que-alcanzo-el-metal/",
-   "medios": 3,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/2027/01/01/precio-del-oro-en-espana-hoy-viernes-1-de-enero-los-maximos-y-minimos-que-alcanzo-el-metal/"
-    },
-    {
-     "n": "Clarín",
-     "link": "https://www.clarin.com/economia/dolar-blue-hoy-cotiza-viernes-01-enero_0_WlXkL1w8yJ.html"
-    },
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-1-de-enero-las-provincias-afectadas-nid01012027/"
-    }
-   ],
-   "horas": 1.0,
-   "porque": "La cubren 3 fuentes."
-  },
-  {
-   "tema": "loc",
-   "titulo": "Aumenta el Seguro Social en Texas: cuánto cobrará un jubilado a partir del 1° de enero de 2027",
-   "link": "https://www.lanacion.com.ar/estados-unidos/texas/aumenta-el-seguro-social-en-texas-cuanto-cobrara-un-jubilado-a-partir-del-1-de-enero-de-2027-nid01012027/",
+   "titulo": "Nuevo aumento de transporte público en el AMBA de enero 2027: cuánto sale viajar en colectivo y subte desde hoy",
+   "link": "https://www.lanacion.com.ar/sociedad/nuevo-aumento-de-transporte-publico-en-el-amba-de-enero-2027-cuanto-sale-viajar-en-colectivo-y-subte-nid01012027/",
    "medios": 3,
    "fuentes": [
     {
      "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/estados-unidos/texas/aumenta-el-seguro-social-en-texas-cuanto-cobrara-un-jubilado-a-partir-del-1-de-enero-de-2027-nid01012027/"
+     "link": "https://www.lanacion.com.ar/sociedad/nuevo-aumento-de-transporte-publico-en-el-amba-de-enero-2027-cuanto-sale-viajar-en-colectivo-y-subte-nid01012027/"
     },
     {
-     "n": "Noticias de la Zona Norte",
-     "link": "https://www.quepasaweb.com.ar/aumenta-el-boleto-de-colectivo-en-provincia-y-ciudad-de-buenos-aires-cuanto-costara-viajar-desde-enero-sgba/"
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/economia/colectivos--subte-y-peajes-del-amba-arrancan-el-ano-con-nuevos-aumentos--a-cuanto-subio-el-viaje_a6b37bad34ee6eb55b4ceddad"
     },
     {
      "n": "Zona Norte (Google News)",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYlE0bGNYYndxbDVoWjFlWlFrZFMzT3h3Q05teE1hSTZTVmd3ejNmY1hLVmN6M0hQUEFfWVFENFQyXzJMR0hzQmZqYml3dzJLSEszci03cnBVS3lKd1pJejZkM2ZvZXYxYk5QVlducWJ3d2JNa2NLRnUzUXVJbmU3ZllvY3FvZ3VJSGoteWIzXzRXWWZsaEliekItell1OGhSUXJ5T2x3ZjY2dVJKV2t6R1UyZXI1Zkc4T3ZTQzBQYWc0aGY3TzVyNExpa0tMVTlXcGFReg?oc=5"
     }
    ],
-   "horas": 1.2,
+   "horas": 0.3,
    "porque": "La cubren 3 fuentes."
   },
   {
-   "tema": "f1",
-   "titulo": "Lando Norris awarded MBE in King's New Year Honours",
-   "link": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/",
-   "medios": 3,
+   "tema": "fut",
+   "titulo": "Agenda de TV del viernes: Premier League, NBA y liga Championship en el comienzo de 2027",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/agenda-de-tv-del-viernes-premier-league-nba-y-liga-championship-en-el-comienzo-de-2027-nid01012027/",
+   "medios": 2,
    "fuentes": [
     {
-     "n": "The Race",
-     "link": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/"
+     "n": "Premier League (Google News)",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ29GUGpac2Fmb1VWZzEzWkprUzZEREJEZW1BaWt4YnlYbHZyQjBlNUxaZWgyTFlGeWIxZEdnaUgtMVV3cFdvWW9BMmxSYl9tUFFLajdOczQ1WV9MUHJYS0NsTHlMY25adnVnSnI1c2JfRFdKT2h1MjRVU2JLMzNfWEE5aXlyNDU1blA2elpzbzltZmxGWkxOT0NYSGIta1lrZkh1NnVkRkVvc1AwaVhUOHg0a1JXSi03VHJ5R3RoWXpDU01jZ2hvZUp5LThvOXVQeGVN?oc=5"
     },
     {
-     "n": "GPFans",
-     "link": "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/"
-    },
-    {
-     "n": "RacingNews365",
-     "link": "https://racingnews365.com/lando-norris-recognised-by-king-charles-iii-in-2027-new-year-honours"
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/deportes/futbol/agenda-de-tv-del-viernes-premier-league-nba-y-liga-championship-en-el-comienzo-de-2027-nid01012027/"
     }
    ],
-   "horas": 18.5,
-   "porque": "La cubren 3 fuentes."
+   "horas": 0.2,
+   "porque": "La cubren 2 fuentes."
   },
   {
    "tema": "fut",
@@ -96,376 +74,877 @@
    "medios": 2,
    "fuentes": [
     {
+     "n": "Premier League (Google News)",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1JrNjlWd1VjbEhxdENpbHQ0QThtTjhNVUNPMkJBWmZjclhaM2UxZi16RzZ2WUhTX3NCdlpPRUJBTWpUV2NPeXZ3VEh1QUh6NWtZZF9yZjdwdV9CUElscVJkbW1scV91YmUtVFI5VVZPN0VBcGVuNGV2d2k2RXp1bktDSzktbW01a1dvV0xLSDlYZWxTMm53ek8wMUQ0UUU?oc=5"
+    },
+    {
      "n": "Sky Sports",
      "link": "https://www.skysports.com/football/live-blog/11661/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results"
-    },
-    {
-     "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWJORnVKYkhMUmNRT1BfRUxYcGNveWJtYUtQWnVYYWl3U2lHUW5ucFJLaGlNYkV6Z0ItLWpGdFVMSnA5M0lISUxNcTQzOXNZSHl3MWZmSW5falN1OGRJM096WmVSSGJ3OEZNTmcySVJsWGtFWURnUzg2S1JhQl9mRWJtRWZqREphTGdjSC00bEJnVWxreE81Y3NCcW5yYklBNXBJSw?oc=5"
-    }
-   ],
-   "horas": 0.2,
-   "porque": "La cubren 2 fuentes."
-  },
-  {
-   "tema": "fut",
-   "titulo": "Man Utd latest: 'Excellent relations' helped conclude JJ Gabriel's Real move",
-   "link": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "medios": 2,
-   "fuentes": [
-    {
-     "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ0NxQ2RvQUlQLXR6MkIxSlU5WkZ3Vno1eU15dkVZU29rT3hmN3VKbjAtWjRfZjl4ZWpxVXY4Yk1xampicVdRbjBPRk9JSjVNYjEtUDk5bFpHalNwT09DQmFiQWdiNHhaeU1Qa3BuV3B2ZTF6UjRkdHRNaWNnMHFPLTl6LVBmckphZHI3SHdYcW1CN09RTkNtUmlaNFROdkY1ek5wVUZxSC1ES21oRmNOZHBQUVNfZGtNaFlWdGYzNEhtZk9xTGlaWFh2Ti01RkxJ?oc=5"
-    },
-    {
-     "n": "Sky Sports",
-     "link": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
     }
    ],
    "horas": 0.7,
    "porque": "La cubren 2 fuentes."
   },
   {
-   "tema": "mundo",
-   "titulo": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
-   "link": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+   "tema": "f1",
+   "titulo": "Exclusive: Aston Martin make clear F1 prediction despite 'late' admission",
+   "link": "https://racingnews365.com/exclusive-aston-martin-make-clear-f1-prediction-despite-late-admission",
    "medios": 2,
    "fuentes": [
     {
-     "n": "BBC Mundo",
-     "link": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss"
+     "n": "RacingNews365",
+     "link": "https://racingnews365.com/exclusive-aston-martin-make-clear-f1-prediction-despite-late-admission"
     },
     {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-cuba-en-vivo-trump-reactivo-la-ley-de-control-comunista-de-1954-nid01012027/"
+     "n": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1094772/brutal-honda-aston-martin-reality-check-shinji-nakano-painful-results-prediction/"
     }
    ],
-   "horas": 0.5,
+   "horas": 1.7,
+   "porque": "La cubren 2 fuentes."
+  },
+  {
+   "tema": "f1",
+   "titulo": "Lando Norris awarded MBE in King's New Year Honours",
+   "link": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/",
+   "medios": 2,
+   "fuentes": [
+    {
+     "n": "The Race",
+     "link": "https://www.the-race.com/extra/lando-norris-awarded-mbe-in-kings-new-year-honours/"
+    },
+    {
+     "n": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1094777/f1-lando-norris-new-year-honour-mbe-king-charles/"
+    }
+   ],
+   "horas": 24.5,
    "porque": "La cubren 2 fuentes."
   }
  ],
  "resto": [
   {
    "tema": "arg",
-   "titulo": "Año Nuevo en llamas en Lima y Callao: reportan 46 incendios en las primeras dos horas del 2027 por bombardas y pirotecnia",
-   "link": "https://www.infobae.com/peru/2027/01/01/emergencia-en-ano-nuevo-bomberos-combaten-incendios-en-smp-comas-y-canta-callao-apenas-arranco-el-2027-por-bombardas-y-pirotecnia/",
+   "titulo": "Trump aclaró que “no hay nada inminente” previsto contra Irán",
+   "link": "https://noticiasargentinas.com/internacionales/trump-aclaro-que--no-hay-nada-inminente--previsto-contra-iran--_a6b37c5c04ee6eb55b4cf7aef",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/internacionales/trump-aclaro-que--no-hay-nada-inminente--previsto-contra-iran--_a6b37c5c04ee6eb55b4cf7aef"
+    }
+   ],
+   "horas": 0.0
+  },
+  {
+   "tema": "arg",
+   "titulo": "Murió un niño de 10 años tras caer 32 pisos desde un balcón en Queens, Nueva York",
+   "link": "https://www.infobae.com/estados-unidos/2027/01/01/murio-un-nino-de-10-anos-tras-caer-32-pisos-desde-un-balcon-en-queens-nueva-york/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/peru/2027/01/01/emergencia-en-ano-nuevo-bomberos-combaten-incendios-en-smp-comas-y-canta-callao-apenas-arranco-el-2027-por-bombardas-y-pirotecnia/"
+     "link": "https://www.infobae.com/estados-unidos/2027/01/01/murio-un-nino-de-10-anos-tras-caer-32-pisos-desde-un-balcon-en-queens-nueva-york/"
     }
    ],
    "horas": 0.1
   },
   {
    "tema": "arg",
-   "titulo": "Año Nuevo 2027: las imágenes que dejó la celebración en Paseo de la Reforma",
-   "link": "https://www.infobae.com/mexico/2027/01/01/ano-nuevo-2027-las-imagenes-que-dejo-la-celebracion-en-paseo-de-la-reforma/",
+   "titulo": "Cómo arreglar las apps que se cierran en un Samsung Galaxy sin restablecer el teléfono",
+   "link": "https://www.infobae.com/tecno/2027/01/01/como-arreglar-las-apps-que-se-cierran-en-un-samsung-galaxy-sin-restablecer-el-telefono/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/mexico/2027/01/01/ano-nuevo-2027-las-imagenes-que-dejo-la-celebracion-en-paseo-de-la-reforma/"
+     "link": "https://www.infobae.com/tecno/2027/01/01/como-arreglar-las-apps-que-se-cierran-en-un-samsung-galaxy-sin-restablecer-el-telefono/"
+    }
+   ],
+   "horas": 0.1
+  },
+  {
+   "tema": "mundo",
+   "titulo": "First European country introduces lifetime cigarette sales ban",
+   "link": "https://rt-english.com/news/650885-uk-tobacco-sale-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "RT World News",
+     "link": "https://rt-english.com/news/650885-uk-tobacco-sale-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
     }
    ],
    "horas": 0.2
   },
   {
    "tema": "arg",
-   "titulo": "Portugal endurece requisitos para nacionalidad y eleva a diez años la residencia exigida",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/portugal-endurece-requisitos-para-nacionalidad-y-eleva-a-diez-anos-la-residencia-exigida/",
+   "titulo": "¿Habrá bono por el convenio colectivo en enero? Lo acordado entre trabajadores y Gobierno",
+   "link": "https://www.infobae.com/peru/2027/01/01/habra-bono-por-el-convenio-colectivo-en-enero-lo-acordado-entre-trabajadores-y-gobierno/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/portugal-endurece-requisitos-para-nacionalidad-y-eleva-a-diez-anos-la-residencia-exigida/"
+     "link": "https://www.infobae.com/peru/2027/01/01/habra-bono-por-el-convenio-colectivo-en-enero-lo-acordado-entre-trabajadores-y-gobierno/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "fut",
+   "titulo": "REVEALED: Official Premier League Fan Team of Matchweek 18 - Premier League",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWh6WnpBUF9JcWZqczdPSDU5Ym9BUDliemF4bXVKYmM0c05JMnhQanJrOC1VX2NOZHdPb1hYNUJUdDFsQjVGMVpTOF9Zc2FCWGRLTGY3Uzl5ek93VklTTF82UU1FMy1Ed1kzS0U5cVRTYzI1czNtRVlTQWVweXFyTmt4dFVuckIyTFAwU21LRmpGYWI0dFVBXzFpNDNxcEtraWUxYllB?oc=5",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Premier League (Google News)",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWh6WnpBUF9JcWZqczdPSDU5Ym9BUDliemF4bXVKYmM0c05JMnhQanJrOC1VX2NOZHdPb1hYNUJUdDFsQjVGMVpTOF9Zc2FCWGRLTGY3Uzl5ek93VklTTF82UU1FMy1Ed1kzS0U5cVRTYzI1czNtRVlTQWVweXFyTmt4dFVuckIyTFAwU21LRmpGYWI0dFVBXzFpNDNxcEtraWUxYllB?oc=5"
     }
    ],
    "horas": 0.2
   },
   {
    "tema": "arg",
-   "titulo": "Las aerolíneas afrontan 2027 bajo la presión del combustible y el riesgo de nuevas quiebras",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/las-aerolineas-afrontan-2027-bajo-la-presion-del-combustible-y-el-riesgo-de-nuevas-quiebras/",
+   "titulo": "México encara 2027 con mayor optimismo económico pese a la incertidumbre comercial",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/mexico-encara-2027-con-mayor-optimismo-economico-pese-a-la-incertidumbre-comercial/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/las-aerolineas-afrontan-2027-bajo-la-presion-del-combustible-y-el-riesgo-de-nuevas-quiebras/"
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/mexico-encara-2027-con-mayor-optimismo-economico-pese-a-la-incertidumbre-comercial/"
     }
    ],
    "horas": 0.2
   },
   {
    "tema": "arg",
-   "titulo": "Países de África Austral celebrarán una cumbre sobre migración el 15 de enero",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/paises-de-africa-austral-celebraran-una-cumbre-sobre-migracion-el-15-de-enero/",
+   "titulo": "Prepárate antes de salir: conoce el pronóstico del clima en Asunción",
+   "link": "https://www.infobae.com/noticias/2027/01/01/preparate-antes-de-salir-conoce-el-pronostico-del-clima-en-asuncion/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/paises-de-africa-austral-celebraran-una-cumbre-sobre-migracion-el-15-de-enero/"
+     "link": "https://www.infobae.com/noticias/2027/01/01/preparate-antes-de-salir-conoce-el-pronostico-del-clima-en-asuncion/"
     }
    ],
    "horas": 0.2
   },
   {
    "tema": "arg",
-   "titulo": "Nace Yatzil, la primera Bebé IMSS de 2027 en la Ciudad de México: Hospital Troncoso recibe a la recién nacida del año",
-   "link": "https://www.infobae.com/mexico/2027/01/01/nace-yatzil-la-primer-bebe-imss-de-2027-en-la-ciudad-de-mexico-hospital-troncoso-recibe-a-la-primera-recien-nacida-del-ano/",
+   "titulo": "Alud provoca 13 muertos en la Cachemira india en pleno rescate por otro con 65 fallecidos",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/alud-provoca-13-muertos-en-la-cachemira-india-en-pleno-rescate-por-otro-con-65-fallecidos/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/mexico/2027/01/01/nace-yatzil-la-primer-bebe-imss-de-2027-en-la-ciudad-de-mexico-hospital-troncoso-recibe-a-la-primera-recien-nacida-del-ano/"
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/alud-provoca-13-muertos-en-la-cachemira-india-en-pleno-rescate-por-otro-con-65-fallecidos/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Resultados de la Triplex de la Once: sorteo 3 de las 14:00",
+   "link": "https://www.infobae.com/espana/2027/01/01/resultados-de-la-triplex-de-la-once-sorteo-3-de-las-1400/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/2027/01/01/resultados-de-la-triplex-de-la-once-sorteo-3-de-las-1400/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Perú cierra el 2026 con una inflación de 7,10 %, la más alta desde 2022",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/peru-cierra-el-2026-con-una-inflacion-de-710-la-mas-alta-desde-2022/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/peru-cierra-el-2026-con-una-inflacion-de-710-la-mas-alta-desde-2022/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Corte de agua para este sábado 02 y domingo 03 de enero: ¿Cuáles son las zonas afectadas?",
+   "link": "https://www.infobae.com/peru/2027/01/01/corte-de-agua-para-este-sabado-02-y-domingo-03-de-enero-cuales-son-las-zonas-afectadas/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/peru/2027/01/01/corte-de-agua-para-este-sabado-02-y-domingo-03-de-enero-cuales-son-las-zonas-afectadas/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Alertas por nieve y hielo en el Reino Unido por la llegada de la tormenta Éric",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/alertas-por-nieve-y-hielo-en-el-reino-unido-por-la-llegada-de-la-tormenta-eric/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/alertas-por-nieve-y-hielo-en-el-reino-unido-por-la-llegada-de-la-tormenta-eric/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "El Celta de 1977 volverá a saltar a Balaídos con la bandera de Galicia",
+   "link": "https://www.infobae.com/espana/agencias/2027/01/01/el-celta-de-1977-volvera-a-saltar-a-balaidos-con-la-bandera-de-galicia/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2027/01/01/el-celta-de-1977-volvera-a-saltar-a-balaidos-con-la-bandera-de-galicia/"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Israel atacó Gaza: 13 muertos, siete de una misma familia",
+   "link": "https://noticiasargentinas.com/internacionales/israel-ataco-gaza--13-muertos--siete-de-una-misma-familia_a6b37c3a14ee6eb55b4cf61c1",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/internacionales/israel-ataco-gaza--13-muertos--siete-de-una-misma-familia_a6b37c3a14ee6eb55b4cf61c1"
     }
    ],
    "horas": 0.2
   },
   {
    "tema": "mundo",
-   "titulo": "Donald Trump cree que el régimen cubano \"se acabará yendo\"",
-   "link": "https://www.dw.com/es/donald-trump-cree-que-el-régimen-cubano-se-acabará-yendo/a-80330261?maca=spa-rss-sp-all-1122-rdf",
+   "titulo": "\"Una escena oscura y violenta\": el cuadro de 1927 que presagió la caída de Alemania y el surgimiento del nazismo",
+   "link": "https://www.bbc.com/mundo/articles/c8e2dz1w30wo?at_medium=RSS&at_campaign=rss",
    "medios": 1,
    "fuentes": [
     {
-     "n": "DW Español",
-     "link": "https://www.dw.com/es/donald-trump-cree-que-el-régimen-cubano-se-acabará-yendo/a-80330261?maca=spa-rss-sp-all-1122-rdf"
+     "n": "BBC Mundo",
+     "link": "https://www.bbc.com/mundo/articles/c8e2dz1w30wo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "horas": 0.2
+  },
+  {
+   "tema": "arg",
+   "titulo": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
+   "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/"
     }
    ],
    "horas": 0.3
-  },
-  {
-   "tema": "arg",
-   "titulo": "Más de tres millones de funcionarios y empleados públicos en España reciben una subida salarial desde hoy",
-   "link": "https://www.infobae.com/espana/2027/01/01/mas-de-tres-millones-de-funcionarios-y-empleados-publicos-en-espana-reciben-una-subida-salarial-desde-hoy/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/2027/01/01/mas-de-tres-millones-de-funcionarios-y-empleados-publicos-en-espana-reciben-una-subida-salarial-desde-hoy/"
-    }
-   ],
-   "horas": 0.3
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cinco detenidos, cuatro de ellos menores, por una agresión sexual a una menor en Mallorca",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/cinco-detenidos-cuatro-de-ellos-menores-por-una-agresion-sexual-a-una-menor-en-mallorca/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/cinco-detenidos-cuatro-de-ellos-menores-por-una-agresion-sexual-a-una-menor-en-mallorca/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Vera, el primer bebé del año en la Comunidad de Madrid",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/vera-el-primer-bebe-del-ano-en-la-comunidad-de-madrid/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/vera-el-primer-bebe-del-ano-en-la-comunidad-de-madrid/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "De Nochebuena al día de Reyes a través de villancicos del folclore cántabro",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/de-nochebuena-al-dia-de-reyes-a-traves-de-villancicos-del-folclore-cantabro/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/de-nochebuena-al-dia-de-reyes-a-traves-de-villancicos-del-folclore-cantabro/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/en-huelga-los-trabajadores-de-los-filtros-de-seguridad-del-aeropuerto-de-barcelona/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/en-huelga-los-trabajadores-de-los-filtros-de-seguridad-del-aeropuerto-de-barcelona/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Bárbara, la monitora de 90 años que da clases gratis en Barcelona: \"Seguiré hasta los 100\"",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/barbara-la-monitora-de-90-anos-que-da-clases-gratis-en-barcelona-seguire-hasta-los-100/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/barbara-la-monitora-de-90-anos-que-da-clases-gratis-en-barcelona-seguire-hasta-los-100/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Serie previa con motivo de la investidura de Lula",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/serie-previa-con-motivo-de-la-investidura-de-lula/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/serie-previa-con-motivo-de-la-investidura-de-lula/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Miles de personas se movilizan en Estambul en apoyo a Gaza y en contra de Israel",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/miles-de-personas-se-movilizan-en-estambul-en-apoyo-a-gaza-y-en-contra-de-israel/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/miles-de-personas-se-movilizan-en-estambul-en-apoyo-a-gaza-y-en-contra-de-israel/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Las ventas de coches en Francia suben un 6,6 % en 2026 con récord del 35 % de eléctricos",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/las-ventas-de-coches-en-francia-suben-un-66-en-2026-con-record-del-35-de-electricos/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/las-ventas-de-coches-en-francia-suben-un-66-en-2026-con-record-del-35-de-electricos/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Prisión para el detenido por presuntamente apuñalar a una pareja por hablar con acento sudamericano en Barcelona",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/prision-para-el-detenido-por-presuntamente-apunalar-a-una-pareja-por-hablar-con-acento-sudamericano-en-barcelona/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/prision-para-el-detenido-por-presuntamente-apunalar-a-una-pareja-por-hablar-con-acento-sudamericano-en-barcelona/"
-    }
-   ],
-   "horas": 0.5
-  },
-  {
-   "tema": "arg",
-   "titulo": "Grecia prohíbe desde hoy las cuentas en redes sociales a menores de 15 años",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/grecia-prohibe-desde-hoy-las-cuentas-en-redes-sociales-a-menores-de-15-anos/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/grecia-prohibe-desde-hoy-las-cuentas-en-redes-sociales-a-menores-de-15-anos/"
-    }
-   ],
-   "horas": 0.5
   },
   {
    "tema": "fut",
-   "titulo": "From the Premier League: English storm threatens Ronaldo in Riyadh derby - Goal.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVVJmek9BUFpoNXFiSWNOb3Voal9zbWwtd2NJVkdiS0ZNS244TGlUOXBqSVgzYTNGWF8tVWtpcGE1UFRVSjdtVU1yeWIybjhmcG00UXllb2s2ZXE5UnRQand1c040Z2ZpTExJODNKWkZGZFptQ2NNeWNKZHQ4czR0eXFPVmZROW83UURQSmlYUF9Qa1ZUaGttRXVna2pfeDRTaGV1c2cyNlBxSVFQRWdVMUpRZlhObWxiX3VhaA?oc=5",
+   "titulo": "Maresca reveals candid chat with Moyes about the challenge of following managerial greats - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazZWOTA5ZzhsdF90dnFDbXRZNUlDNUNodmkxZ2pycVk0WGd5UlBkUXctUmo5Rk5mYlBCQUwzdHVFVlpuczhPVXhuV2VZRlNEQVBveXdsSXRaelR0bW5Uck5iUGdmUXlvTnpVVDR2Y2UyclhYNUlTMHFENUIwMC1Sd2pJSVlVYnUxV1lEOUE3ZnJNOVE?oc=5",
    "medios": 1,
    "fuentes": [
     {
      "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVVJmek9BUFpoNXFiSWNOb3Voal9zbWwtd2NJVkdiS0ZNS244TGlUOXBqSVgzYTNGWF8tVWtpcGE1UFRVSjdtVU1yeWIybjhmcG00UXllb2s2ZXE5UnRQand1c040Z2ZpTExJODNKWkZGZFptQ2NNeWNKZHQ4czR0eXFPVmZROW83UURQSmlYUF9Qa1ZUaGttRXVna2pfeDRTaGV1c2cyNlBxSVFQRWdVMUpRZlhObWxiX3VhaA?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazZWOTA5ZzhsdF90dnFDbXRZNUlDNUNodmkxZ2pycVk0WGd5UlBkUXctUmo5Rk5mYlBCQUwzdHVFVlpuczhPVXhuV2VZRlNEQVBveXdsSXRaelR0bW5Uck5iUGdmUXlvTnpVVDR2Y2UyclhYNUlTMHFENUIwMC1Sd2pJSVlVYnUxV1lEOUE3ZnJNOVE?oc=5"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Costa Rica igualó en 2026 el récord de víctimas colaterales por homicidios",
+   "link": "https://www.infobae.com/costa-rica/2027/01/01/costa-rica-igualo-en-2026-el-record-de-victimas-colaterales-por-homicidios/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/costa-rica/2027/01/01/costa-rica-igualo-en-2026-el-record-de-victimas-colaterales-por-homicidios/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "fut",
+   "titulo": "Arsenal vs Ipswich Town Premier League Preview: Resolute - The Short Fuse",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbUdiYk9RVFAyRmphM3VJN2lJZXZ0TExWc2RWYnZNb3pWS2lXZU5yZzlxSlJ3TGN5ZHJ1ZW9va3l5Z2lpOGRLVy1YRDcxMlNVYkhUaWdycC1PU2piUzZaOE1Ub0xMS3RFbW1kOElEYXhyTlZObk1INU1CcmtfZ2xMSjhNZzFQbW5aS1Y2U1BuZFZOc0F5YUhWZWVINi1hbzN6aEFkTHNTR29HRzJwSlczb2FFaUZyTmQtb1hwUHZFcHZGNEVpLU8zN0h5NkQyaHhfdTZSandZLXh0anhpREdOZ3BRMXFOdHNtdTJwUGhWd29VVE9KeEo4?oc=5",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Premier League (Google News)",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbUdiYk9RVFAyRmphM3VJN2lJZXZ0TExWc2RWYnZNb3pWS2lXZU5yZzlxSlJ3TGN5ZHJ1ZW9va3l5Z2lpOGRLVy1YRDcxMlNVYkhUaWdycC1PU2piUzZaOE1Ub0xMS3RFbW1kOElEYXhyTlZObk1INU1CcmtfZ2xMSjhNZzFQbW5aS1Y2U1BuZFZOc0F5YUhWZWVINi1hbzN6aEFkTHNTR29HRzJwSlczb2FFaUZyTmQtb1hwUHZFcHZGNEVpLU8zN0h5NkQyaHhfdTZSandZLXh0anhpREdOZ3BRMXFOdHNtdTJwUGhWd29VVE9KeEo4?oc=5"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Un hombre murió tras caer de un murallón en Mar del Plata",
+   "link": "https://www.lanacion.com.ar/seguridad/un-hombre-murio-tras-caer-de-un-murallon-en-mar-del-plata-nid01012027/",
+   "medios": 2,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/seguridad/un-hombre-murio-tras-caer-de-un-murallon-en-mar-del-plata-nid01012027/"
+    },
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/sociedad/ano-nuevo-tragico-en-mar-del-plata--murio-un-hombre-tras-caer-por-el-acantilado-_a6b37ab254ee6eb55b4cdf56b"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Ataques armados, accidentes de tránsito y un cuerpo en bolsas marcaron el cambio de año en Guatemala",
+   "link": "https://www.infobae.com/guatemala/2027/01/01/ataques-armados-accidentes-de-transito-y-un-cuerpo-en-bolsas-marcaron-el-cambio-de-ano-en-guatemala/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/guatemala/2027/01/01/ataques-armados-accidentes-de-transito-y-un-cuerpo-en-bolsas-marcaron-el-cambio-de-ano-en-guatemala/"
+    }
+   ],
+   "horas": 0.3
+  },
+  {
+   "tema": "arg",
+   "titulo": "Conducir en 2027: todo lo que la DGT obliga a llevar en el coche y las multas por no hacerlo",
+   "link": "https://www.infobae.com/espana/2027/01/01/conducir-en-2027-todo-lo-que-la-dgt-obliga-a-llevar-en-el-coche-y-las-multas-por-no-hacerlo/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/2027/01/01/conducir-en-2027-todo-lo-que-la-dgt-obliga-a-llevar-en-el-coche-y-las-multas-por-no-hacerlo/"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "Petro criticó la politica de seguridad de Abelardo de la Espriella tras atentado del ELN con carro bomba en Pamplona: “Es una guerra total”",
+   "link": "https://www.infobae.com/colombia/2027/01/01/petro-critico-la-politica-de-seguridad-de-abelardo-de-la-espriella-tras-atentado-del-eln-con-carro-bomba-en-pamplona-es-una-guerra-total/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/colombia/2027/01/01/petro-critico-la-politica-de-seguridad-de-abelardo-de-la-espriella-tras-atentado-del-eln-con-carro-bomba-en-pamplona-es-una-guerra-total/"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "República Dominicana dio la bienvenida a una niña y un niño en las primeras horas de 2027",
+   "link": "https://www.infobae.com/republica-dominicana/2027/01/01/republica-dominicana-dio-la-bienvenida-a-una-nina-y-un-nino-en-las-primeras-horas-de-2027/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/republica-dominicana/2027/01/01/republica-dominicana-dio-la-bienvenida-a-una-nina-y-un-nino-en-las-primeras-horas-de-2027/"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "Eliminan una tasa migratoria y avanzan en la simplificación del transporte terrestre internacional",
+   "link": "https://www.infobae.com/movant/2026/12/30/eliminan-una-tasa-migratoria-y-avanzan-en-la-simplificacion-del-transporte-terrestre-internacional/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/movant/2026/12/30/eliminan-una-tasa-migratoria-y-avanzan-en-la-simplificacion-del-transporte-terrestre-internacional/"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "Trump dice que traerá de regreso a los estadounidenses atrapados en Cuba",
+   "link": "https://noticiasargentinas.com/internacionales/trump-dice-que-traera-de-regreso-a-los-estadounidenses-atrapados-en-cuba_a6b37beec4ee6eb55b4cf1d7d",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/internacionales/trump-dice-que-traera-de-regreso-a-los-estadounidenses-atrapados-en-cuba_a6b37beec4ee6eb55b4cf1d7d"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "fut",
+   "titulo": "Chelsea and Manchester United told to go all out for 11-cap England star - talkSPORT",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXFrMWFoY0F4d05CVmJiWUNLQVdCOEdDUjdNOWhkQXNWYnpsZFR2WkVyWmZuMDRBR3I4eEVjWEp0RElDREZrbTR1bDF2TTE1eGlPRDlUUW92NEpjMzNSRlNKN3VBbm5ObDdud21OOEZoR1ZDcVdWRk9PQjE5YVQyR1hXVG5xTUNtX2taaktnT1ZHNWtpenZKZUtGOGdab200S01j?oc=5",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Premier League (Google News)",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXFrMWFoY0F4d05CVmJiWUNLQVdCOEdDUjdNOWhkQXNWYnpsZFR2WkVyWmZuMDRBR3I4eEVjWEp0RElDREZrbTR1bDF2TTE1eGlPRDlUUW92NEpjMzNSRlNKN3VBbm5ObDdud21OOEZoR1ZDcVdWRk9PQjE5YVQyR1hXVG5xTUNtX2taaktnT1ZHNWtpenZKZUtGOGdab200S01j?oc=5"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "Fernando Zampedri, el goleador de 38 años que se metió entre los diez mejores del mundo y quedó a un gol de Lionel Messi",
+   "link": "https://www.lanacion.com.ar/deportes/futbol/fernando-zampedri-el-goleador-de-38-anos-que-se-metio-entre-los-diez-mejores-del-mundo-y-quedo-a-un-nid01012027/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/deportes/futbol/fernando-zampedri-el-goleador-de-38-anos-que-se-metio-entre-los-diez-mejores-del-mundo-y-quedo-a-un-nid01012027/"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "En un intento de robo mataron a un oficial de la Policía de la Ciudad delante de su novia en La Matanza",
+   "link": "https://www.lanacion.com.ar/seguridad/en-un-intento-de-robo-mataron-a-un-oficial-de-la-policia-de-la-ciudad-delante-de-su-novia-en-la-nid01012027/",
+   "medios": 2,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/seguridad/en-un-intento-de-robo-mataron-a-un-oficial-de-la-policia-de-la-ciudad-delante-de-su-novia-en-la-nid01012027/"
+    },
+    {
+     "n": "Clarín",
+     "link": "https://www.clarin.com/policiales/isidro-casanova-mataron-tiros-policia-ciudad-brindis-ano-nuevo_0_lhjaUewdB2.html"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "Cómo ver “The Take”, el thriller de Denzel Washington y Robert Pattinson, en Netflix",
+   "link": "https://www.infobae.com/entretenimiento/2027/01/01/como-ver-the-take-el-thriller-de-denzel-washington-y-robert-pattinson-en-netflix/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/entretenimiento/2027/01/01/como-ver-the-take-el-thriller-de-denzel-washington-y-robert-pattinson-en-netflix/"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "Estalló la crisis en Ferrari: la figura clave que amenaza con renunciar si contratan a Christian Horner",
+   "link": "https://www.infobae.com/deportes/2027/01/01/estallo-la-crisis-en-ferrari-la-figura-clave-que-amenaza-con-renunciar-si-contratan-a-christian-horner/",
+   "medios": 2,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/deportes/2027/01/01/estallo-la-crisis-en-ferrari-la-figura-clave-que-amenaza-con-renunciar-si-contratan-a-christian-horner/"
+    },
+    {
+     "n": "GPFans",
+     "link": "https://www.gpfans.com/en/f1-news/1094738/ferrari-f1-christian-horner-signing-john-elkann-final-decision/"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "Colas desde primera hora en Compostela para ser los primeros en cruzar la puerta santa",
+   "link": "https://www.infobae.com/espana/agencias/2027/01/01/colas-desde-primera-hora-en-compostela-para-ser-los-primeros-en-cruzar-la-puerta-santa/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2027/01/01/colas-desde-primera-hora-en-compostela-para-ser-los-primeros-en-cruzar-la-puerta-santa/"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "mundo",
+   "titulo": "Dystopian tech of 2026: Playing God",
+   "link": "https://rt-english.com/news/650857-dystopian-tech-2026-part-3/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "RT World News",
+     "link": "https://rt-english.com/news/650857-dystopian-tech-2026-part-3/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+    }
+   ],
+   "horas": 0.4
+  },
+  {
+   "tema": "arg",
+   "titulo": "El acuerdo de libre comercio Mercosur-Singapur entra en vigencia para Argentina",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/el-acuerdo-de-libre-comercio-mercosur-singapur-entra-en-vigencia-para-argentina/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/el-acuerdo-de-libre-comercio-mercosur-singapur-entra-en-vigencia-para-argentina/"
     }
    ],
    "horas": 0.5
   },
   {
-   "tema": "f1",
-   "titulo": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
-   "link": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/",
+   "tema": "arg",
+   "titulo": "Israel mata a 19 gazatíes en el primer día de 2027, el máximo desde la llegada de Eisenkot",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/israel-mata-a-19-gazaties-en-el-primer-dia-de-2027-el-maximo-desde-la-llegada-de-eisenkot/",
    "medios": 1,
    "fuentes": [
     {
-     "n": "Autosport",
-     "link": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/"
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/israel-mata-a-19-gazaties-en-el-primer-dia-de-2027-el-maximo-desde-la-llegada-de-eisenkot/"
     }
    ],
    "horas": 0.5
   },
   {
    "tema": "arg",
-   "titulo": "Cuba: ¿fin de año o fin de ciclo?",
-   "link": "https://www.infobae.com/america/opinion/2027/01/01/cuba-fin-de-ano-o-fin-de-ciclo/",
+   "titulo": "La UA celebra la pausa humanitaria entre el Gobierno de la RDC y los rebeldes del FRN",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/la-ua-celebra-la-pausa-humanitaria-entre-el-gobierno-de-la-rdc-y-los-rebeldes-del-frn/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/opinion/2027/01/01/cuba-fin-de-ano-o-fin-de-ciclo/"
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/la-ua-celebra-la-pausa-humanitaria-entre-el-gobierno-de-la-rdc-y-los-rebeldes-del-frn/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Este es el calendario lunar de la semana en España",
+   "link": "https://www.infobae.com/espana/2027/01/01/este-es-el-calendario-lunar-de-la-semana-en-espana/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/2027/01/01/este-es-el-calendario-lunar-de-la-semana-en-espana/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Un atentado del ELN contra un batallón militar en Norte de Santander deja dos muertos y cuatro heridos",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/un-atentado-del-eln-contra-un-batallon-militar-en-norte-de-santander-deja-dos-muertos-y-cuatro-heridos/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/un-atentado-del-eln-contra-un-batallon-militar-en-norte-de-santander-deja-dos-muertos-y-cuatro-heridos/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Cordialidad entre Eder Sarabia y Hansi Flick antes del derbi",
+   "link": "https://www.infobae.com/espana/agencias/2027/01/01/cordialidad-entre-eder-sarabia-y-hansi-flick-antes-del-derbi/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2027/01/01/cordialidad-entre-eder-sarabia-y-hansi-flick-antes-del-derbi/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Matarazzo: \"Queremos empezar fuertes este año\"",
+   "link": "https://www.infobae.com/espana/agencias/2027/01/01/matarazzo-queremos-empezar-fuertes-este-ano/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2027/01/01/matarazzo-queremos-empezar-fuertes-este-ano/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Calendario deportivo de 2027: Mundiales de fútbol, baloncesto y año preolímpico cargado",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/calendario-deportivo-de-2027-mundiales-de-futbol-baloncesto-y-ano-preolimpico-cargado/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/calendario-deportivo-de-2027-mundiales-de-futbol-baloncesto-y-ano-preolimpico-cargado/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Ciclón extratropical en el sur de Brasil deja dos muertos y cancelan los festejos de Año Nuevo",
+   "link": "https://noticiasargentinas.com/internacionales/ciclon-extratropical-en-el-sur-de-brasil-deja-dos-muertos-y-cancelan-los-festejos-de-ano-nuevo_a6b37b9f64ee6eb55b4ced0ae",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/internacionales/ciclon-extratropical-en-el-sur-de-brasil-deja-dos-muertos-y-cancelan-los-festejos-de-ano-nuevo_a6b37b9f64ee6eb55b4ced0ae"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Van der Poel arrasa en el GP Sven Nys sin dar opción a Van Aert",
+   "link": "https://www.infobae.com/espana/agencias/2027/01/01/van-der-poel-arrasa-en-el-gp-sven-nys-sin-dar-opcion-a-van-aert/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/agencias/2027/01/01/van-der-poel-arrasa-en-el-gp-sven-nys-sin-dar-opcion-a-van-aert/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "OpenAI, Meta y Anthropic contratan auditores externos para revisar la seguridad de sus modelos de inteligencia artificial",
+   "link": "https://www.infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Crece 19% el presupuesto para pueblos originarios del Edomex: Congreso aprueba destinar hasta 3 mil 800 mdp a comunidades",
+   "link": "https://www.infobae.com/mexico/2027/01/01/crece-19-el-presupuesto-para-pueblos-originarios-del-edomex-congreso-aprueba-destinar-hasta-3-mil-800-mdp-a-comunidades/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/mexico/2027/01/01/crece-19-el-presupuesto-para-pueblos-originarios-del-edomex-congreso-aprueba-destinar-hasta-3-mil-800-mdp-a-comunidades/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Los jugadores que no serán tenidos en cuenta para el inicio de la pretemporada de Boca",
+   "link": "https://noticiasargentinas.com/deportes/los-jugadores-que-no-seran-tenidos-en-cuenta-para-el-inicio-de-la-pretemporada-de-boca_a6b37c01d4ee6eb55b4cf348e",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/deportes/los-jugadores-que-no-seran-tenidos-en-cuenta-para-el-inicio-de-la-pretemporada-de-boca_a6b37c01d4ee6eb55b4cf348e"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "arg",
+   "titulo": "Los repartidores retoman la huelga en Año Nuevo y denuncian represalias de las empresas tras un paro “histórico” el 25 de diciembre",
+   "link": "https://www.infobae.com/espana/2027/01/01/los-repartidores-retoman-la-huelga-en-ano-nuevo-y-denuncian-represalias-de-las-empresas-tras-un-paro-historico-el-25-de-diciembre/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/espana/2027/01/01/los-repartidores-retoman-la-huelga-en-ano-nuevo-y-denuncian-represalias-de-las-empresas-tras-un-paro-historico-el-25-de-diciembre/"
+    }
+   ],
+   "horas": 0.5
+  },
+  {
+   "tema": "mundo",
+   "titulo": "Hundreds detained as New Year’s celebrations turn violent across Europe (VIDEOS)",
+   "link": "https://rt-english.com/news/650883-new-year-clashes-europe/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "RT World News",
+     "link": "https://rt-english.com/news/650883-new-year-clashes-europe/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+    }
+   ],
+   "horas": 0.6
+  },
+  {
+   "tema": "arg",
+   "titulo": "Receta de merengue relleno con dulce de leche, rápida y fácil",
+   "link": "https://www.infobae.com/tendencias/2027/01/01/receta-de-merengue-relleno-con-dulce-de-leche-rapida-y-facil/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/tendencias/2027/01/01/receta-de-merengue-relleno-con-dulce-de-leche-rapida-y-facil/"
+    }
+   ],
+   "horas": 0.6
+  },
+  {
+   "tema": "arg",
+   "titulo": "Los aumentos establecidos para enero del 2027: qué servicios actualizan su valor este mes",
+   "link": "https://www.lanacion.com.ar/economia/los-aumentos-establecidos-para-enero-del-2027-que-servicios-actualizan-su-valor-este-mes-nid01012027/",
+   "medios": 2,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/economia/los-aumentos-establecidos-para-enero-del-2027-que-servicios-actualizan-su-valor-este-mes-nid01012027/"
+    },
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/interes-general/ano-nuevo--como-funcionan-los-servicios-publicos-en-la-ciudad-este-1--de-enero_a6b37a6c54ee6eb55b4cdaf51"
+    }
+   ],
+   "horas": 0.6
+  },
+  {
+   "tema": "arg",
+   "titulo": "Los Angeles Lakers fue vendida por una suma récord en el deporte: 12.500.000.000 de dólares",
+   "link": "https://www.lanacion.com.ar/deportes/basquetbol/los-angeles-lakers-fue-vendida-por-una-suma-record-en-el-deporte-12500000000-de-dolares-nid31122026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/deportes/basquetbol/los-angeles-lakers-fue-vendida-por-una-suma-record-en-el-deporte-12500000000-de-dolares-nid31122026/"
+    }
+   ],
+   "horas": 0.6
+  },
+  {
+   "tema": "arg",
+   "titulo": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 1 de enero",
+   "link": "https://www.infobae.com/mexico/2027/01/01/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-1-de-enero/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/mexico/2027/01/01/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-1-de-enero/"
+    }
+   ],
+   "horas": 0.6
+  },
+  {
+   "tema": "arg",
+   "titulo": "Adolescente de 16 años quedó herido en explosión en taller de pirotecnia clandestino en Yucatán",
+   "link": "https://www.infobae.com/mexico/2027/01/01/adolescente-de-16-anos-quedo-herido-en-explosion-en-taller-de-pirotecnia-clandestino-en-yucatan/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/mexico/2027/01/01/adolescente-de-16-anos-quedo-herido-en-explosion-en-taller-de-pirotecnia-clandestino-en-yucatan/"
+    }
+   ],
+   "horas": 0.6
+  },
+  {
+   "tema": "arg",
+   "titulo": "Pampita despidió el 2026 junto a sus hijos desde las playas de Punta del Este",
+   "link": "https://www.infobae.com/teleshow/2027/01/01/pampita-despidio-el-2026-junto-a-sus-hijos-desde-las-playas-de-punta-del-este/",
+   "medios": 2,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/teleshow/2027/01/01/pampita-despidio-el-2026-junto-a-sus-hijos-desde-las-playas-de-punta-del-este/"
+    },
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/espectaculos/-este-ano-me-salvaron-la-vida---luck-ra-despidio-el-2026-con-un-emotivo-mensaje_a6b37ad974ee6eb55b4ce1d56"
+    }
+   ],
+   "horas": 0.6
+  },
+  {
+   "tema": "fut",
+   "titulo": "Spurs latest: Richarlison arrives in Turkey ahead of move to Trabzonspor",
+   "link": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Sky Sports",
+     "link": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
     }
    ],
    "horas": 0.7
   },
   {
    "tema": "arg",
-   "titulo": "Hamás acusa al Gobierno de Eisenkot de \"intensificar el \"genocidio en Gaza tras ataques",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/hamas-acusa-al-gobierno-de-eisenkot-de-intensificar-el-genocidio-en-gaza-tras-ataques/",
+   "titulo": "La borrasca Eric dejará precipitaciones en la Península y Baleares durante el fin de semana",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/la-borrasca-eric-dejara-precipitaciones-en-la-peninsula-y-baleares-durante-el-fin-de-semana/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/hamas-acusa-al-gobierno-de-eisenkot-de-intensificar-el-genocidio-en-gaza-tras-ataques/"
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/la-borrasca-eric-dejara-precipitaciones-en-la-peninsula-y-baleares-durante-el-fin-de-semana/"
     }
    ],
    "horas": 0.7
   },
   {
    "tema": "arg",
-   "titulo": "El acuerdo comercial entre la UE e Indonesia entra provisionalmente en vigor",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/el-acuerdo-comercial-entre-la-ue-e-indonesia-entra-provisionalmente-en-vigor/",
+   "titulo": "Arbeloa: \"Creo en mis jugadores y en el equipo y en fútbol todo puede cambiar\"",
+   "link": "https://www.infobae.com/espana/agencias/2027/01/01/arbeloa-creo-en-mis-jugadores-y-en-el-equipo-y-en-futbol-todo-puede-cambiar/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/el-acuerdo-comercial-entre-la-ue-e-indonesia-entra-provisionalmente-en-vigor/"
+     "link": "https://www.infobae.com/espana/agencias/2027/01/01/arbeloa-creo-en-mis-jugadores-y-en-el-equipo-y-en-futbol-todo-puede-cambiar/"
     }
    ],
    "horas": 0.7
   },
   {
    "tema": "arg",
-   "titulo": "Fallece un hombre en un incendio de vivienda en Peal de Becerro",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/fallece-un-hombre-en-un-incendio-de-vivienda-en-peal-de-becerro/",
+   "titulo": "(Previa) La Real busca asaltar Europa y Levante y Valencia viven un derbi por la zona baja en el Ciutat",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/previa-la-real-busca-asaltar-europa-y-levante-y-valencia-viven-un-derbi-por-la-zona-baja-en-el-ciutat/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/fallece-un-hombre-en-un-incendio-de-vivienda-en-peal-de-becerro/"
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/previa-la-real-busca-asaltar-europa-y-levante-y-valencia-viven-un-derbi-por-la-zona-baja-en-el-ciutat/"
     }
    ],
    "horas": 0.7
   },
   {
    "tema": "arg",
-   "titulo": "El dobles mixto Vekic y Pavic dan el primer triunfo a Croacia ante Kazajistán",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/el-dobles-mixto-vekic-y-pavic-dan-el-primer-triunfo-a-croacia-ante-kazajistan/",
+   "titulo": "Elon Musk no cumplió su promesa sobre ‘La Odisea’: su película hecha con IA se quedó en siete minutos",
+   "link": "https://www.infobae.com/entretenimiento/2027/01/01/elon-musk-no-cumplio-su-promesa-sobre-la-odisea-su-pelicula-hecha-con-ia-se-quedo-en-siete-minutos/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/el-dobles-mixto-vekic-y-pavic-dan-el-primer-triunfo-a-croacia-ante-kazajistan/"
+     "link": "https://www.infobae.com/entretenimiento/2027/01/01/elon-musk-no-cumplio-su-promesa-sobre-la-odisea-su-pelicula-hecha-con-ia-se-quedo-en-siete-minutos/"
+    }
+   ],
+   "horas": 0.7
+  },
+  {
+   "tema": "arg",
+   "titulo": "Causa AFA: apartaron a Guillermo Tofoni como querellante",
+   "link": "https://noticiasargentinas.com/politica/causa-afa--apartaron-a-guillermo-tofoni-como-querellante_a6b37bf1c4ee6eb55b4cf21b1",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/politica/causa-afa--apartaron-a-guillermo-tofoni-como-querellante_a6b37bf1c4ee6eb55b4cf21b1"
+    }
+   ],
+   "horas": 0.7
+  },
+  {
+   "tema": "arg",
+   "titulo": "El año comienza en Barcelona con un baño solidario en el mar Mediterráneo",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/el-ano-comienza-en-barcelona-con-un-bano-solidario-en-el-mar-mediterraneo/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/el-ano-comienza-en-barcelona-con-un-bano-solidario-en-el-mar-mediterraneo/"
     }
    ],
    "horas": 0.7
@@ -484,711 +963,222 @@
    "horas": 0.7
   },
   {
-   "tema": "arg",
-   "titulo": "Injerto capilar: los errores que se deben evitar durante la recuperación y las señales que requieren atención médica",
-   "link": "https://www.infobae.com/salud/2027/01/01/injerto-capilar-los-errores-que-se-deben-evitar-durante-la-recuperacion-y-las-senales-que-requieren-atencion-medica/",
+   "tema": "esp",
+   "titulo": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+   "link": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
    "medios": 1,
    "fuentes": [
     {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/2027/01/01/injerto-capilar-los-errores-que-se-deben-evitar-durante-la-recuperacion-y-las-senales-que-requieren-atencion-medica/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Una tumba vikinga ignorada durante décadas cambia el mapa de la producción artesanal escandinava del siglo VIII",
-   "link": "https://www.infobae.com/america/mundo/2027/01/01/una-tumba-vikinga-ignorada-durante-decadas-cambia-el-mapa-de-la-produccion-artesanal-escandinava-del-siglo-viii/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2027/01/01/una-tumba-vikinga-ignorada-durante-decadas-cambia-el-mapa-de-la-produccion-artesanal-escandinava-del-siglo-viii/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Astrónomos proponen que un planeta similar a la Tierra podría esconderse más allá de Neptuno",
-   "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/astronomos-proponen-que-un-planeta-similar-a-la-tierra-podria-esconderse-mas-alla-de-neptuno/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/astronomos-proponen-que-un-planeta-similar-a-la-tierra-podria-esconderse-mas-alla-de-neptuno/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "La tristeza que llega cuando se apagan las luces de las fiestas tiene causas reconocibles y abordaje posible",
-   "link": "https://www.infobae.com/salud/2027/01/01/la-tristeza-que-llega-cuando-se-apagan-las-luces-de-las-fiestas-tiene-causas-reconocibles-y-abordaje-posible/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/2027/01/01/la-tristeza-que-llega-cuando-se-apagan-las-luces-de-las-fiestas-tiene-causas-reconocibles-y-abordaje-posible/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Científicos mapean por primera vez cómo envejece el sistema inmune y descubren células que bloquean la respuesta del cuerpo",
-   "link": "https://www.infobae.com/salud/ciencia/2027/01/01/cientificos-mapean-por-primera-vez-como-envejece-el-sistema-inmune-y-descubren-celulas-que-bloquean-la-respuesta-del-cuerpo/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/ciencia/2027/01/01/cientificos-mapean-por-primera-vez-como-envejece-el-sistema-inmune-y-descubren-celulas-que-bloquean-la-respuesta-del-cuerpo/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Desarrollan un dispositivo de luz infrarroja que podría anticipar si una fractura ósea va a sanar",
-   "link": "https://www.infobae.com/salud/ciencia/2027/01/01/desarrollan-un-dispositivo-de-luz-infrarroja-que-podria-anticipar-si-una-fractura-osea-va-a-sanar/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/ciencia/2027/01/01/desarrollan-un-dispositivo-de-luz-infrarroja-que-podria-anticipar-si-una-fractura-osea-va-a-sanar/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cómo el parásito que inspiró The Last of Us mantiene a las hormigas adheridas a la vegetación durante meses",
-   "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/como-el-parasito-que-inspiro-the-last-of-us-mantiene-a-las-hormigas-adheridas-a-la-vegetacion-durante-meses/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/como-el-parasito-que-inspiro-the-last-of-us-mantiene-a-las-hormigas-adheridas-a-la-vegetacion-durante-meses/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Un nuevo índice global reveló cuáles son las 10 ciudades más poderosas del mundo en 2026",
-   "link": "https://www.infobae.com/america/mundo/2027/01/01/un-nuevo-indice-global-revelo-cuales-son-las-10-ciudades-mas-poderosas-del-mundo-en-2026/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2027/01/01/un-nuevo-indice-global-revelo-cuales-son-las-10-ciudades-mas-poderosas-del-mundo-en-2026/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Una IA podría detectar señales de riesgo cardiovascular en la grasa que rodea el corazón: cómo funciona",
-   "link": "https://www.infobae.com/salud/ciencia/2027/01/01/una-ia-podria-detectar-senales-de-riesgo-cardiovascular-en-la-grasa-que-rodea-el-corazon-como-funciona/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/ciencia/2027/01/01/una-ia-podria-detectar-senales-de-riesgo-cardiovascular-en-la-grasa-que-rodea-el-corazon-como-funciona/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Por qué el manganeso podría transformar las baterías de litio del futuro",
-   "link": "https://www.infobae.com/tecno/2027/01/01/por-que-el-manganeso-podria-transformar-las-baterias-de-litio-del-futuro/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/tecno/2027/01/01/por-que-el-manganeso-podria-transformar-las-baterias-de-litio-del-futuro/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Por qué perder músculo es más peligroso que el sobrepeso y qué tiene que ver con el Alzheimer y la diabetes",
-   "link": "https://www.infobae.com/tendencias/2027/01/01/por-que-perder-musculo-es-mas-peligroso-que-el-sobrepeso-y-que-tiene-que-ver-con-el-alzheimer-y-la-diabetes/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/tendencias/2027/01/01/por-que-perder-musculo-es-mas-peligroso-que-el-sobrepeso-y-que-tiene-que-ver-con-el-alzheimer-y-la-diabetes/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
-   "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Snow globing, la trampa romántica de las fiestas: cómo reconocer a alguien que solo quiere una relación hasta año nuevo",
-   "link": "https://www.infobae.com/tendencias/2027/01/01/snow-globing-la-trampa-romantica-de-las-fiestas-como-reconocer-a-alguien-que-solo-quiere-una-relacion-hasta-ano-nuevo/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/tendencias/2027/01/01/snow-globing-la-trampa-romantica-de-las-fiestas-como-reconocer-a-alguien-que-solo-quiere-una-relacion-hasta-ano-nuevo/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "El origen de los propósitos de Año Nuevo, una tradición que nació hace más de 4.000 años",
-   "link": "https://www.infobae.com/america/mundo/2027/01/01/el-origen-de-los-propositos-de-ano-nuevo-una-tradicion-que-nacio-hace-mas-de-4000-anos/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2027/01/01/el-origen-de-los-propositos-de-ano-nuevo-una-tradicion-que-nacio-hace-mas-de-4000-anos/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "5,4 billones de partículas: simularon la Vía Láctea estrella por estrella con IA y tres supercomputadoras",
-   "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/54-billones-de-particulas-simularon-la-via-lactea-estrella-por-estrella-con-ia-y-tres-supercomputadoras/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/54-billones-de-particulas-simularon-la-via-lactea-estrella-por-estrella-con-ia-y-tres-supercomputadoras/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Momificación, conversaciones y espera de meses para la sepultura: así es el curioso ritual funerario en una región de Indonesia",
-   "link": "https://www.infobae.com/america/mundo/2027/01/01/momificacion-conversaciones-y-espera-de-meses-para-la-sepultura-asi-es-el-curioso-ritual-funerario-en-una-region-de-indonesia/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2027/01/01/momificacion-conversaciones-y-espera-de-meses-para-la-sepultura-asi-es-el-curioso-ritual-funerario-en-una-region-de-indonesia/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "De la novela a la pantalla: Hogwarts se convirtió en la verdadera estrella de la serie Harry Potter",
-   "link": "https://www.infobae.com/entretenimiento/2027/01/01/de-la-novela-a-la-pantalla-hogwarts-se-convirtio-en-la-verdadera-estrella-de-la-serie-harry-potter/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/entretenimiento/2027/01/01/de-la-novela-a-la-pantalla-hogwarts-se-convirtio-en-la-verdadera-estrella-de-la-serie-harry-potter/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Qué relación existe entre IA y pensamiento crítico, según un metaanálisis",
-   "link": "https://www.infobae.com/tecno/2027/01/01/que-relacion-existe-entre-ia-y-pensamiento-critico-segun-un-metaanalisis/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/tecno/2027/01/01/que-relacion-existe-entre-ia-y-pensamiento-critico-segun-un-metaanalisis/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Resistencia antimicrobiana: descubren cómo una bacteria bloquea en minutos un antibiótico de último recurso",
-   "link": "https://www.infobae.com/salud/ciencia/2027/01/01/resistencia-antimicrobiana-descubren-como-una-bacteria-bloquea-en-minutos-un-antibiotico-de-ultimo-recurso/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/ciencia/2027/01/01/resistencia-antimicrobiana-descubren-como-una-bacteria-bloquea-en-minutos-un-antibiotico-de-ultimo-recurso/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Hallan 63 tumbas de la Edad del Hierro excavadas en ceniza volcánica cerca del Vesubio",
-   "link": "https://www.infobae.com/america/mundo/2027/01/01/hallan-63-tumbas-de-la-edad-del-hierro-excavadas-en-ceniza-volcanica-cerca-del-vesubio/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2027/01/01/hallan-63-tumbas-de-la-edad-del-hierro-excavadas-en-ceniza-volcanica-cerca-del-vesubio/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "La confesión de John Lennon sobre un clásico de Paul McCartney",
-   "link": "https://www.infobae.com/historias/2027/01/01/la-confesion-de-john-lennon-sobre-un-clasico-de-paul-mccartney/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/historias/2027/01/01/la-confesion-de-john-lennon-sobre-un-clasico-de-paul-mccartney/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "El costo hídrico de los centros de datos: riesgos para ríos, lagos y redes de tratamiento",
-   "link": "https://www.infobae.com/america/medio-ambiente/2027/01/01/el-costo-hidrico-de-los-centros-de-datos-riesgos-para-rios-lagos-y-redes-de-tratamiento/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/medio-ambiente/2027/01/01/el-costo-hidrico-de-los-centros-de-datos-riesgos-para-rios-lagos-y-redes-de-tratamiento/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cuál es el río más corto de Europa y por qué nadie puede verlo completo a simple vista",
-   "link": "https://www.infobae.com/america/mundo/2027/01/01/cual-es-el-rio-mas-corto-de-europa-y-por-que-nadie-puede-verlo-completo-a-simple-vista/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2027/01/01/cual-es-el-rio-mas-corto-de-europa-y-por-que-nadie-puede-verlo-completo-a-simple-vista/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Un fósil de dos millones de años comparte con los hombres modernos un rasgo que hoy desconcierta a la ciencia",
-   "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/un-fosil-de-dos-millones-de-anos-comparte-con-los-hombres-modernos-un-rasgo-que-hoy-desconcierta-a-la-ciencia/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/un-fosil-de-dos-millones-de-anos-comparte-con-los-hombres-modernos-un-rasgo-que-hoy-desconcierta-a-la-ciencia/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
-   "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cuáles son los panes que los nutricionistas consideran más saludables",
-   "link": "https://www.infobae.com/tendencias/2027/01/01/cuales-son-los-panes-que-los-nutricionistas-consideran-mas-saludables/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/tendencias/2027/01/01/cuales-son-los-panes-que-los-nutricionistas-consideran-mas-saludables/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cómo una bacteria produce un fármaco mortal para tumores sin destruirse",
-   "link": "https://www.infobae.com/salud/ciencia/2027/01/01/como-una-bacteria-produce-un-farmaco-mortal-para-tumores-sin-destruirse/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/ciencia/2027/01/01/como-una-bacteria-produce-un-farmaco-mortal-para-tumores-sin-destruirse/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
-   "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "7 preguntas para revisar 2026, redefinir metas y planificar 2027, según una experta",
-   "link": "https://www.infobae.com/tendencias/2027/01/01/7-preguntas-para-revisar-2026-redefinir-metas-y-planificar-2027-segun-una-experta/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/tendencias/2027/01/01/7-preguntas-para-revisar-2026-redefinir-metas-y-planificar-2027-segun-una-experta/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Sergio Vainman: los secretos detrás de Montaña rusa, La banda del Golden Rocket y de la polémica Zona de riesgo",
-   "link": "https://www.lanacion.com.ar/espectaculos/personajes/sergio-vainman-los-secretos-de-uno-de-los-autores-de-montana-rusa-la-banda-del-golden-rocket-y-de-la-nid01012027/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/espectaculos/personajes/sergio-vainman-los-secretos-de-uno-de-los-autores-de-montana-rusa-la-banda-del-golden-rocket-y-de-la-nid01012027/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "El Superniño ya golpea a la economía argentina más allá del campo",
-   "link": "https://www.lanacion.com.ar/economia/el-supernino-ya-golpea-a-la-economia-argentina-mas-alla-del-campo-nid01012027/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/economia/el-supernino-ya-golpea-a-la-economia-argentina-mas-alla-del-campo-nid01012027/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Así arrancan 2027 las empresas argentinas: más sociedades, menos empleadores y mayor morosidad",
-   "link": "https://noticiasargentinas.com/economia/asi-arrancan-2027-las-empresas-argentinas--mas-sociedades--menos-empleadores-y-mayor-morosidad_a6b36c80cce1f36f63e4f0418",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Agencia Noticias Argentinas",
-     "link": "https://noticiasargentinas.com/economia/asi-arrancan-2027-las-empresas-argentinas--mas-sociedades--menos-empleadores-y-mayor-morosidad_a6b36c80cce1f36f63e4f0418"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "fut",
-   "titulo": "Agenda de TV del viernes: Premier League, NBA y liga Championship en el comienzo de 2027",
-   "link": "https://www.lanacion.com.ar/deportes/futbol/agenda-de-tv-del-viernes-premier-league-nba-y-liga-championship-en-el-comienzo-de-2027-nid01012027/",
-   "medios": 2,
-   "fuentes": [
-    {
-     "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2lrMExwcEw0U3hQNVJYWjlwRUV5SzI3dXNjVVM5RUJjbEJVdWJMU3RRZWhzazRrbWhDRk8xRkZVa0NOSHA3dlVBeVFmRDdka3FiT2lLbUM4VlltLVBseXdqNWNuMk9rUk5VcUVfRTFiUnhhQkMwTmw5U3hLaVd4RzVLb1J0anIyTjBDalNRbXR5YVZfaDJqMXJGMU92Tmtibm1uMkZWRFk0bXV2N1FBay1pTQ?oc=5"
-    },
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/deportes/futbol/agenda-de-tv-del-viernes-premier-league-nba-y-liga-championship-en-el-comienzo-de-2027-nid01012027/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "fut",
-   "titulo": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues - ESPN",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1dsY011SURHMlA5bktiME9jQklJOXhxWXdmNTJ3UjNMR2l4cU1BakpBaDh4bE8wVldnYzZ6MEpLZjdOQWY2NzIzNVNZb2t3V3RoWGE1TWpUS0U1TUdZZ180VWh4M2VzSVpOOWJ1LWJrTHhKby1CbHBWZlVLRm9jVGJ4NDBMQ0lKQ0VBSDMxR2k?oc=5",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1dsY011SURHMlA5bktiME9jQklJOXhxWXdmNTJ3UjNMR2l4cU1BakpBaDh4bE8wVldnYzZ6MEpLZjdOQWY2NzIzNVNZb2t3V3RoWGE1TWpUS0U1TUdZZ180VWh4M2VzSVpOOWJ1LWJrTHhKby1CbHBWZlVLRm9jVGJ4NDBMQ0lKQ0VBSDMxR2k?oc=5"
+     "n": "Phys.org",
+     "link": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html"
     }
    ],
    "horas": 0.7
   },
   {
    "tema": "f1",
-   "titulo": "The 14 drivers seeking a new deal at the end of the 2027 F1 season",
-   "link": "https://racingnews365.com/the-14-drivers-seeking-a-new-deal-at-the-end-of-the-2027-f1-season",
+   "titulo": "Why 'ridiculous' Marc Marquez is the greatest MotoGP rider of all-time",
+   "link": "https://racingnews365.com/why-ridiculous-marc-marquez-is-the-greatest-motogp-rider-of-all-time",
    "medios": 1,
    "fuentes": [
     {
      "n": "RacingNews365",
-     "link": "https://racingnews365.com/the-14-drivers-seeking-a-new-deal-at-the-end-of-the-2027-f1-season"
+     "link": "https://racingnews365.com/why-ridiculous-marc-marquez-is-the-greatest-motogp-rider-of-all-time"
     }
    ],
    "horas": 0.7
   },
   {
    "tema": "arg",
-   "titulo": "Entre tambores, flautas y pieles de oso gigantes: el particular festejo en Moldavia para recibir el Año Nuevo",
-   "link": "https://www.infobae.com/america/mundo/2027/01/01/entre-tambores-flautas-y-pieles-de-oso-gigantes-el-particular-festejo-en-moldavia-para-recibir-el-ano-nuevo/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/mundo/2027/01/01/entre-tambores-flautas-y-pieles-de-oso-gigantes-el-particular-festejo-en-moldavia-para-recibir-el-ano-nuevo/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Un hilo de agua y cientos de reseñas con 5 estrellas: cómo una broma viral en Inglaterra engañó a turistas de todo el mundo",
-   "link": "https://www.infobae.com/virales/2027/01/01/un-hilo-de-agua-y-cientos-de-resenas-con-5-estrellas-como-una-broma-viral-en-inglaterra-engano-a-turistas-de-todo-el-mundo/",
-   "medios": 2,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/virales/2027/01/01/un-hilo-de-agua-y-cientos-de-resenas-con-5-estrellas-como-una-broma-viral-en-inglaterra-engano-a-turistas-de-todo-el-mundo/"
-    },
-    {
-     "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/sociedad/a-donde-van-turistas-de-todo-el-mundo-palpitan-las-exclusivas-fiestas-de-ano-nuevo-en-punta-del-este-nid31122026/"
-    }
-   ],
-   "horas": 0.7
-  },
-  {
-   "tema": "arg",
-   "titulo": "Mauricio Asta: la carrera que dejó inconclusa, su mirada sobre MasterChef y las ganas de regresar a la televisión",
-   "link": "https://www.lanacion.com.ar/espectaculos/personajes/mauricio-asta-la-carrera-que-dejo-inconclusa-su-mirada-sobre-masterchef-y-las-ganas-de-regresar-a-la-nid01012027/",
+   "titulo": "Después de Año Nuevo: qué alimentos elegir para recuperar una rutina saludable, según expertos",
+   "link": "https://www.lanacion.com.ar/sociedad/despues-de-ano-nuevo-que-alimentos-elegir-para-recuperar-una-rutina-saludable-segun-expertos-nid01012027/",
    "medios": 1,
    "fuentes": [
     {
      "n": "La Nación",
-     "link": "https://www.lanacion.com.ar/espectaculos/personajes/mauricio-asta-la-carrera-que-dejo-inconclusa-su-mirada-sobre-masterchef-y-las-ganas-de-regresar-a-la-nid01012027/"
+     "link": "https://www.lanacion.com.ar/sociedad/despues-de-ano-nuevo-que-alimentos-elegir-para-recuperar-una-rutina-saludable-segun-expertos-nid01012027/"
     }
    ],
    "horas": 0.7
   },
   {
    "tema": "arg",
-   "titulo": "Incendios en CDMX y Edomex marcan el cierre de 2026: arde puesto de pirotecnia en Tonatico",
-   "link": "https://www.infobae.com/mexico/2027/01/01/incendios-en-cdmx-y-edomex-marcan-el-cierre-de-2026-arde-puesto-de-pirotecnia-en-tonatico/",
+   "titulo": "Juegos Panamericanos 2027: las expectativas de la Argentina, los candidatos al oro y el desafío de volver al top 5",
+   "link": "https://www.lanacion.com.ar/deportes/juegos-olimpicos/juegos-panamericanos-2027-las-expectativas-de-la-argentina-los-candidatos-al-oro-y-el-desafio-de-nid29122026/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "La Nación",
+     "link": "https://www.lanacion.com.ar/deportes/juegos-olimpicos/juegos-panamericanos-2027-las-expectativas-de-la-argentina-los-candidatos-al-oro-y-el-desafio-de-nid29122026/"
+    }
+   ],
+   "horas": 0.7
+  },
+  {
+   "tema": "arg",
+   "titulo": "‘Mortal Kombat 3′ sigue en marcha con un guion terminado, de acuerdo con Lewis Tan",
+   "link": "https://www.infobae.com/malditos-nerds/2027/01/01/mortal-kombat-3-sigue-en-marcha-con-un-guion-terminado-de-acuerdo-con-lewis-tan/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/mexico/2027/01/01/incendios-en-cdmx-y-edomex-marcan-el-cierre-de-2026-arde-puesto-de-pirotecnia-en-tonatico/"
+     "link": "https://www.infobae.com/malditos-nerds/2027/01/01/mortal-kombat-3-sigue-en-marcha-con-un-guion-terminado-de-acuerdo-con-lewis-tan/"
+    }
+   ],
+   "horas": 0.7
+  },
+  {
+   "tema": "arg",
+   "titulo": "La Filarmónica de Viena brindó su tradicional Concierto de Año Nuevo con un director ruso al frente y una histórica participación femenina",
+   "link": "https://www.infobae.com/cultura/2027/01/01/la-filarmonica-de-viena-brindo-su-tradicional-concierto-de-ano-nuevo-con-un-director-ruso-al-frente-y-una-historica-participacion-femenina/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/cultura/2027/01/01/la-filarmonica-de-viena-brindo-su-tradicional-concierto-de-ano-nuevo-con-un-director-ruso-al-frente-y-una-historica-participacion-femenina/"
     }
    ],
    "horas": 0.8
   },
   {
    "tema": "arg",
-   "titulo": "Si te llega una carta de Hacienda podría no ser real: este es el método para comprobar que no se trata de una estafa",
-   "link": "https://www.infobae.com/espana/2027/01/01/si-te-llega-una-carta-de-hacienda-podria-no-ser-real-este-es-el-metodo-para-comprobar-que-no-se-trata-de-una-estafa/",
+   "titulo": "Santiago Sandoval dispara su valor de mercado en 2026: de un millón a 7.5 millones de euros en apenas doce meses",
+   "link": "https://www.infobae.com/mexico/deportes/2027/01/01/santiago-sandoval-dispara-su-valor-de-mercado-en-2026-de-un-millon-a-75-millones-de-euros-en-apenas-doce-meses/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/espana/2027/01/01/si-te-llega-una-carta-de-hacienda-podria-no-ser-real-este-es-el-metodo-para-comprobar-que-no-se-trata-de-una-estafa/"
+     "link": "https://www.infobae.com/mexico/deportes/2027/01/01/santiago-sandoval-dispara-su-valor-de-mercado-en-2026-de-un-millon-a-75-millones-de-euros-en-apenas-doce-meses/"
+    }
+   ],
+   "horas": 0.8
+  },
+  {
+   "tema": "arg",
+   "titulo": "Sol peruano recuperó terreno frente al dólar en los últimos días del 2026: ¿A qué se debió?",
+   "link": "https://www.infobae.com/peru/2027/01/01/sol-peruano-recupero-terreno-frente-al-dolar-en-los-ultimos-dias-del-2026-a-que-se-debio/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/peru/2027/01/01/sol-peruano-recupero-terreno-frente-al-dolar-en-los-ultimos-dias-del-2026-a-que-se-debio/"
+    }
+   ],
+   "horas": 0.8
+  },
+  {
+   "tema": "arg",
+   "titulo": "Dos detenidos y armas secuestradas por el crimen de un policía de la Ciudad en San Justo",
+   "link": "https://noticiasargentinas.com/sociedad/dos-detenidos-y-armas-secuestradas-por-el-crimen-de-un-policia-de-la-ciudad-en-san-justo_a6b37bcb94ee6eb55b4cefb91",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Agencia Noticias Argentinas",
+     "link": "https://noticiasargentinas.com/sociedad/dos-detenidos-y-armas-secuestradas-por-el-crimen-de-un-policia-de-la-ciudad-en-san-justo_a6b37bcb94ee6eb55b4cefb91"
+    }
+   ],
+   "horas": 0.8
+  },
+  {
+   "tema": "arg",
+   "titulo": "CDMX se despide de la licencia de conducir permanente: qué opciones habrá a partir de este 2027 y cuáles serán los costos",
+   "link": "https://www.infobae.com/mexico/2027/01/01/cdmx-se-despide-de-la-licencia-de-conducir-permanente-que-opciones-habra-a-partir-de-este-2027-y-cuales-seran-los-costos/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/mexico/2027/01/01/cdmx-se-despide-de-la-licencia-de-conducir-permanente-que-opciones-habra-a-partir-de-este-2027-y-cuales-seran-los-costos/"
     }
    ],
    "horas": 0.9
   },
   {
    "tema": "arg",
-   "titulo": "La última Navidad del rey Juan Carlos I y su madre, María de las Mercedes de Borbón y Orleans: el viaje a Lanzarote que terminó en tragedia",
-   "link": "https://www.infobae.com/espana/2027/01/01/la-ultima-navidad-del-rey-juan-carlos-i-y-su-madre-maria-de-las-mercedes-de-borbon-y-orleans-el-viaje-a-lanzarote-que-termino-en-tragedia/",
+   "titulo": "Reportan que SpaceX comenzó a recoger basura espacial que dejó lanzamientos de propulsores en el Golfo de México",
+   "link": "https://www.infobae.com/mexico/2027/01/01/reportan-que-spacex-comenzo-a-recoger-basura-espacial-que-dejo-lanzamientos-de-propulsores-en-el-golfo-de-mexico/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/espana/2027/01/01/la-ultima-navidad-del-rey-juan-carlos-i-y-su-madre-maria-de-las-mercedes-de-borbon-y-orleans-el-viaje-a-lanzarote-que-termino-en-tragedia/"
-    }
-   ],
-   "horas": 0.9
-  },
-  {
-   "tema": "fut",
-   "titulo": "Fantasy Premier League: Which striker is the biggest priority? Gameweek 19 dilemmas - BBC",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52MkdVVFlPQmx3aTktODNtUFUzT21pYVpHanotVzBPdFQwQWFpMndOOHYtY1ZiNDE1QXZweFBNX2YzeENwSWJQdDIzcGRHMDktTkxUSUpPVnF4ZkJvSW1IQTIxOUVBeFlwMmcw?oc=5",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52MkdVVFlPQmx3aTktODNtUFUzT21pYVpHanotVzBPdFQwQWFpMndOOHYtY1ZiNDE1QXZweFBNX2YzeENwSWJQdDIzcGRHMDktTkxUSUpPVnF4ZkJvSW1IQTIxOUVBeFlwMmcw?oc=5"
-    }
-   ],
-   "horas": 0.9
-  },
-  {
-   "tema": "fut",
-   "titulo": "Liverpool v Coventry stats: Wirtz chance creation, past meetings and a sub landmark soon - Liverpool FC",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3hkTUp2OXZCRlFjd3VDOV9GTVJmQUx6bFM0bTU1SFNBRUZHbk5Pd25zSHFCTVlweDdwS01CV0JMU29ZemdMVnk5R2stcWd5SUNYQmRfbEZEdHpNNHFUbmRTd3lOSnNEUW5vWDE1NHpQcDJhLTNzOUhtbDRfWjNuVEk0Z2tGZzBjM24zNzJ5UXROX2NKOTIwMVVRZnR5a0pxaF9od1FRYWNCOEw0TE9mRjR5elhPb0N6WWJj?oc=5",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Premier League (Google News)",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3hkTUp2OXZCRlFjd3VDOV9GTVJmQUx6bFM0bTU1SFNBRUZHbk5Pd25zSHFCTVlweDdwS01CV0JMU29ZemdMVnk5R2stcWd5SUNYQmRfbEZEdHpNNHFUbmRTd3lOSnNEUW5vWDE1NHpQcDJhLTNzOUhtbDRfWjNuVEk0Z2tGZzBjM24zNzJ5UXROX2NKOTIwMVVRZnR5a0pxaF9od1FRYWNCOEw0TE9mRjR5elhPb0N6WWJj?oc=5"
+     "link": "https://www.infobae.com/mexico/2027/01/01/reportan-que-spacex-comenzo-a-recoger-basura-espacial-que-dejo-lanzamientos-de-propulsores-en-el-golfo-de-mexico/"
     }
    ],
    "horas": 0.9
   },
   {
    "tema": "arg",
-   "titulo": "'Perfectos conocidos', un 'spin-off' que sustituye los móviles por un volcán",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/perfectos-conocidos-un-spin-off-que-sustituye-los-moviles-por-un-volcan/",
+   "titulo": "El alcalde de Nueva York Zohran Mamdani se declaró seguidor de Karol G y reveló qué canción de la colombiana tiene en repetición: “Es un temazo”",
+   "link": "https://www.infobae.com/colombia/2027/01/01/el-alcalde-de-nueva-york-zohran-mamdani-se-declaro-seguidor-de-karol-g-y-revelo-que-cancion-de-la-colombiana-tiene-en-repeticion-es-un-temazo/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/perfectos-conocidos-un-spin-off-que-sustituye-los-moviles-por-un-volcan/"
+     "link": "https://www.infobae.com/colombia/2027/01/01/el-alcalde-de-nueva-york-zohran-mamdani-se-declaro-seguidor-de-karol-g-y-revelo-que-cancion-de-la-colombiana-tiene-en-repeticion-es-un-temazo/"
+    }
+   ],
+   "horas": 0.9
+  },
+  {
+   "tema": "arg",
+   "titulo": "Abelardo de la Espriella informó la captura en Cúcuta de encargado de finanzas del Tren de Aragua: es requerido por EE. UU.",
+   "link": "https://www.infobae.com/colombia/2027/01/01/abelardo-de-la-espriella-informo-la-captura-en-cucuta-de-encargado-de-finanzas-del-tren-de-aragua-es-requerido-por-ee-uu/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/colombia/2027/01/01/abelardo-de-la-espriella-informo-la-captura-en-cucuta-de-encargado-de-finanzas-del-tren-de-aragua-es-requerido-por-ee-uu/"
+    }
+   ],
+   "horas": 0.9
+  },
+  {
+   "tema": "arg",
+   "titulo": "Así recibieron el Año Nuevo los jugadores de la selección argentina: del elegante look de Julián a la cena que se quemó",
+   "link": "https://www.infobae.com/deportes/2027/01/01/asi-recibieron-el-ano-nuevo-los-jugadores-de-la-seleccion-argentina-del-elegante-look-de-julian-a-la-cena-que-se-quemo/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/deportes/2027/01/01/asi-recibieron-el-ano-nuevo-los-jugadores-de-la-seleccion-argentina-del-elegante-look-de-julian-a-la-cena-que-se-quemo/"
+    }
+   ],
+   "horas": 0.9
+  },
+  {
+   "tema": "arg",
+   "titulo": "Asciende a 114 el número de fallecidos por el fenómeno de El Niño en Ecuador",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/asciende-a-114-el-numero-de-fallecidos-por-el-fenomeno-de-el-nino-en-ecuador/",
+   "medios": 1,
+   "fuentes": [
+    {
+     "n": "Infobae",
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/asciende-a-114-el-numero-de-fallecidos-por-el-fenomeno-de-el-nino-en-ecuador/"
     }
    ],
    "horas": 1.0
   },
   {
    "tema": "arg",
-   "titulo": "Los presupuestos de 2023 encadenan su cuarta prórroga a la espera del nuevo Gobierno",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/los-presupuestos-de-2023-encadenan-su-cuarta-prorroga-a-la-espera-del-nuevo-gobierno/",
+   "titulo": "Las bolsas en América no operan por ser festivo en sus respectivos países",
+   "link": "https://www.infobae.com/america/agencias/2027/01/01/las-bolsas-en-america-no-operan-por-ser-festivo-en-sus-respectivos-paises/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/los-presupuestos-de-2023-encadenan-su-cuarta-prorroga-a-la-espera-del-nuevo-gobierno/"
+     "link": "https://www.infobae.com/america/agencias/2027/01/01/las-bolsas-en-america-no-operan-por-ser-festivo-en-sus-respectivos-paises/"
     }
    ],
    "horas": 1.0
   },
   {
    "tema": "arg",
-   "titulo": "Quince años después del fin de ETA, Euskadi vigila los rescoldos de la violencia política",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/quince-anos-despues-del-fin-de-eta-euskadi-vigila-los-rescoldos-de-la-violencia-politica/",
+   "titulo": "Así cerró 2026: lo que muestran los datos sobre mexicanos detenidos por ICE",
+   "link": "https://www.infobae.com/mexico/2027/01/01/asi-cerro-2026-lo-que-muestran-los-datos-sobre-mexicanos-detenidos-por-ice/",
    "medios": 1,
    "fuentes": [
     {
      "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/quince-anos-despues-del-fin-de-eta-euskadi-vigila-los-rescoldos-de-la-violencia-politica/"
-    }
-   ],
-   "horas": 1.0
-  },
-  {
-   "tema": "arg",
-   "titulo": "Encuentran a una persona muerta durante la extinción de un incendio en A Coruña",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/encuentran-a-una-persona-muerta-durante-la-extincion-de-un-incendio-en-a-coruna/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/encuentran-a-una-persona-muerta-durante-la-extincion-de-un-incendio-en-a-coruna/"
-    }
-   ],
-   "horas": 1.0
-  },
-  {
-   "tema": "arg",
-   "titulo": "Presidente taiwanés advierte contra el uso chino de la fuerza en discurso del 1 de enero",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/presidente-taiwanes-advierte-contra-el-uso-chino-de-la-fuerza-en-discurso-del-1-de-enero/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/presidente-taiwanes-advierte-contra-el-uso-chino-de-la-fuerza-en-discurso-del-1-de-enero/"
-    }
-   ],
-   "horas": 1.0
-  },
-  {
-   "tema": "arg",
-   "titulo": "La secuela de Until Dawn y Metroid Ravenous, videojuegos destacados para empezar el año",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/la-secuela-de-until-dawn-y-metroid-ravenous-videojuegos-destacados-para-empezar-el-ano/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/la-secuela-de-until-dawn-y-metroid-ravenous-videojuegos-destacados-para-empezar-el-ano/"
-    }
-   ],
-   "horas": 1.0
-  },
-  {
-   "tema": "arg",
-   "titulo": "Calendario deportivo 2027: los grandes eventos mundiales y el camino de los atletas argentinos hacia Los Ángeles 2028",
-   "link": "https://www.clarin.com/deportes/calendario-deportivo-2027-grandes-eventos-mundiales-camino-atletas-argentinos-angeles-2028_0_TRVhQ59Qw7.html",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Clarín",
-     "link": "https://www.clarin.com/deportes/calendario-deportivo-2027-grandes-eventos-mundiales-camino-atletas-argentinos-angeles-2028_0_TRVhQ59Qw7.html"
-    }
-   ],
-   "horas": 1.0
-  },
-  {
-   "tema": "arg",
-   "titulo": "Presentamos Sykka: Gastos sin fronteras para un mundo digital",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/presentamos-sykka-gastos-sin-fronteras-para-un-mundo-digital/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/presentamos-sykka-gastos-sin-fronteras-para-un-mundo-digital/"
-    }
-   ],
-   "horas": 1.0
-  },
-  {
-   "tema": "arg",
-   "titulo": "Iberia inicia el año de su centenario con un plan de 6.000 millones de euros y mejoras a bordo",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/iberia-inicia-el-ano-de-su-centenario-con-un-plan-de-6000-millones-de-euros-y-mejoras-a-bordo/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/iberia-inicia-el-ano-de-su-centenario-con-un-plan-de-6000-millones-de-euros-y-mejoras-a-bordo/"
-    }
-   ],
-   "horas": 1.0
-  },
-  {
-   "tema": "arg",
-   "titulo": "30 años del adiós de Miguel Induráin",
-   "link": "https://www.infobae.com/espana/agencias/2027/01/01/30-anos-del-adios-de-miguel-indurain/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/espana/agencias/2027/01/01/30-anos-del-adios-de-miguel-indurain/"
-    }
-   ],
-   "horas": 1.0
-  },
-  {
-   "tema": "arg",
-   "titulo": "El aceite de oliva, de España en especial, se beneficia en enero de arancel reducido en China",
-   "link": "https://www.infobae.com/america/agencias/2027/01/01/el-aceite-de-oliva-de-espana-en-especial-se-beneficia-en-enero-de-arancel-reducido-en-china/",
-   "medios": 1,
-   "fuentes": [
-    {
-     "n": "Infobae",
-     "link": "https://www.infobae.com/america/agencias/2027/01/01/el-aceite-de-oliva-de-espana-en-especial-se-beneficia-en-enero-de-arancel-reducido-en-china/"
+     "link": "https://www.infobae.com/mexico/2027/01/01/asi-cerro-2026-lo-que-muestran-los-datos-sobre-mexicanos-detenidos-por-ice/"
     }
    ],
    "horas": 1.0
@@ -1196,6 +1186,7 @@
  ],
  "errores": [
   "NASA Science",
+  "Noticias de la Zona Norte",
   "Página/12"
  ]
 }
